@@ -60,6 +60,16 @@
   footer .glyphs { color: var(--gold); letter-spacing: 6px; }
   footer a { display: inline-block; margin-top: 24px; font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #6A5A40; text-decoration: none; border: 1px solid #3a3020; padding: 8px 20px; border-radius: 2px; transition: color .2s, border-color .2s; }
   footer a:hover { color: var(--gold); border-color: var(--gold); }
+
+  /* Article navigation and a consistent hierarchy for the reorganised essay. */
+  .toc { margin: 34px 0 42px; padding: 22px 26px; border: 1px solid #55462a; background: #17140f; border-radius: 4px; }
+  .toc h2 { margin: 0 0 14px; font-size: 19px; }
+  .toc ol { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 22px; }
+  .toc a { display: block; font-size: 17px; line-height: 1.4; padding: 5px 0; text-decoration: none; }
+  .toc a:hover, .toc a:focus-visible { text-decoration: underline; }
+  h2[id] { scroll-margin-top: 20px; }
+  .box h4 { font-family: 'Cinzel', serif; font-size: 15px; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 12px; color: inherit; }
+  @media(max-width: 520px) { .toc ol { grid-template-columns: 1fr; } .toc { padding: 18px; } .box { padding: 20px; } }
 </style>
 </head>
 <body>
@@ -81,14 +91,16 @@
 
   <p>What follows is neither a recipe nor a prophecy. It is an <em>imagined experiment</em>: a coherent architecture, carried to its last consequences, to see whether it holds. I do not claim it would work. I claim it is worth imagining honestly —showing it standing and showing it crack—, because to think a different order is the only way to discover why ours is the way it is.</p>
 
-  <h2>I. Power as service, not as prize</h2>
+  <nav class="toc" aria-label="Contents"><h2>Contents</h2><ol><li><a href="#power">I. Power as service, not as prize</a></li><li><a href="#powers">II. The five powers</a></li><li><a href="#property">III. Property and economy</a></li><li><a href="#citizenship">IV. Nationality and citizenship</a></li><li><a href="#welfare">V. Rights, duties and coexistence</a></li><li><a href="#authorities">VI. Authorities and public service</a></li><li><a href="#justice">VII. Justice and institutional safeguards</a></li><li><a href="#keys">VIII. The two keys</a></li><li><a href="#experiment">IX. The honesty of the experiment</a></li></ol></nav>
+
+  <h2 id="power">I. Power as service, not as prize</h2>
 
   <p>There is an iron law beneath all political history: <strong>in any system where the prize of office is power, office ends up occupied by those who crave power.</strong> It is pure adverse selection. However many checks you add, the ambitious will always be hungrier than the upright. The only way for servants to rule rather than masters is for office to <em>stop being a prize</em>.</p>
 
-  <p>So imagine that office is not elected: it is <strong>offered</strong>. Anyone may volunteer. But on accepting it they sign two conditions:</p>
+  <p>So imagine that office is not elected: <strong>it is offered</strong>. Every first-class citizen may volunteer as a candidate. Candidacy means accepting the conditions of public service and, should the candidate reach the presidency, the mortal bond.</p>
 
   <div class="box red">
-    <h3>The mortal bond</h3>
+    <h4>The mortal bond</h4>
     <p>Only the <strong>president</strong> lives under it: he is the sole office the people evaluate. Each month, first-class citizens score his conduct. If in that vote the <strong>ballots cast exceed 20% of the population</strong> and <strong>more than 50%</strong> of them are unfavorable, he accepts his own <strong>execution</strong>. One governs with one's life as the bond. The other offices answer not to the vote but to whoever appoints them; yet anyone who rises may be obliged to take the presidency, and with it this bond.</p>
   </div>
 
@@ -102,30 +114,26 @@
 
   <p>But vocation, on its own, is not enough. It is of no use to <em>want</em> to serve if one does not <strong>know how</strong> to serve. A well-meaning but incompetent ruler is, in the long run, as lethal to the people —and to himself— as a corrupt one: he piles up mistakes, decides late and badly, promises what he cannot deliver, and month after month the citizens' scoring reflects it without mercy. For a people is not judged by its intentions, but by what it receives. Thus the mortal bond filters not only for nobility of purpose, but also for <strong>competence</strong>: the incapable is condemned to displease the majority and, in consequence, to die. Vocation lets you in; only capacity keeps you alive. The system does not reward the one who wishes to do good, but the one who, wishing it, knows how.</p>
 
-  <div class="box red">
-    <h3>Resignation</h3>
-    <p>An office-holder is free to <strong>resign at any time</strong>, provided they do so <strong>before the evaluation</strong>, never after. But since on taking office they <strong>donated everything to the state</strong>, on leaving they are reduced to a <strong>second-class citizen</strong>.</p>
+  <div class="box blue">
+    <h4>Voting and abstention</h4>
+    <p>Only <strong>first-class citizens may vote</strong>, that is, those who hold real estate in lifelong usufruct. The endowment confers that right on coming of age; losing one’s last property means losing it. The monthly evaluation and its consequences are those laid down in the mortal bond.</p>
+    <p>What moves anyone to vote? <strong>Discontent</strong> and <strong>interest</strong>. The satisfied do not come out; only the <strong>aggrieved</strong> and the <strong>interested</strong> go to the polls. That is why the one thing that truly saves the president is <strong>abstention</strong>, and abstention is earned only through even-handedness, aggrieving no one to favour others. Any <strong>arbitrariness</strong> —favouring one sector at another's expense— manufactures his own votes against: it rouses the aggrieved, adds the interested to them, and pushes turnout toward the lethal threshold. The bond does not punish being unpopular: it punishes being <strong>arbitrary</strong>, for arbitrariness is the one thing that breaks the silence that protects him. That is why the intelligent president understands that he is <strong>bound to be even-handed</strong>: not out of virtue, but out of calculation.</p>
   </div>
 
-  <div class="box red">
-    <h3>Retirement</h3>
-    <p>On turning <strong>65</strong>, the office-holder may <strong>re-enlist</strong> with a <strong>10% increase</strong>, or <strong>retire</strong>: they then become a <strong>citizen</strong> and keep their <strong>monthly allowance for life</strong> —so long as they meet the requirements of a citizen—, with <strong>75%</strong> for the widow or widower; and, unlike the serving official, may <strong>accumulate property freely</strong>, for at that age whatever they accumulate will soon revert to the common. Re-enlistment binds for <strong>at least a year</strong>: whoever resigns after 65 without having turned 66 loses that 10%. Once 66, they may leave the post whenever they wish —keeping that 10%— or stay on.</p>
-  </div>
-
-  <h2>II. The five powers</h2>
+  <h2 id="powers">II. The five powers</h2>
 
   <p>A power without checks rots however well it is designed. The new order divides power into five, and the mortal bond rules only where it must.</p>
 
   <ul class="powers">
     <li><b>Legislative.</b> The office that sets direction and represents the will of the people. At its apex stands the <strong>president</strong>, the only one living under the mortal bond and scored by the people every month. Here power emanates from the people <em>truly and without pause</em>: not every four years, but in a permanent referendum carrying the maximum possible sanction.</li>
-    <li><b>Executive.</b> In a society without want or enthroned hierarchy, most conflicts dry up on their own, so the executive stays minimal. Its reason for being is to curb the <strong>mafias</strong>, which are the shadow of the system: the lust for dominion that, exiled from the legitimate paths, takes refuge in the illegal. They live off appetite, not need —drugs, prostitution, gambling, corruption— and so they never vanish. The moral line is clean: total freedom over oneself —even to ruin or drug oneself, if informed—; all the force of the state wherever there is a non-consenting victim. Drugs, in fact, are dispensed free and pure at pharmacies, with exhaustive information: thus the dealer's market is annihilated, while a world that is not hostile strips the drug of its reason for being, which was always to flee.</li>
+    <li><b>Executive.</b> In a society without want or enthroned hierarchy, most conflicts dry up on their own, so the executive stays minimal. Its reason for being is to curb the <strong>mafias</strong>, which are the shadow of the system: the lust for dominion that, exiled from the legitimate paths, takes refuge in the illegal. They live off appetite, not need —drugs, prostitution, gambling, corruption— and so they never vanish. The moral line is clean: total freedom over oneself —even to ruin or drug oneself, if informed—; all the force of the state wherever there is a non-consenting victim. Drugs, in fact, are dispensed free and pure at pharmacies, with exhaustive information: thus the dealer's market is annihilated, while a world that is not hostile strips the drug of its reason for being, which was always to flee. Availability does not exempt citizens from the alcohol and drug checks set out below.</li>
     <li><b>Judicial.</b> The only power that is <em>not</em> subject to popularity, and deliberately so: justice must protect the unpopular, and a judge who needed the majority's approval would hand down lynchings. They are career judges, professional and independent, held to account not for pleasing but for <strong>getting it right</strong>: three sentences overturned on review within a span of five years —counted from the date of each sentence—, and expulsion from the bench. Expulsion, not death —a judge under threat of death would turn coward—. Thus, safe from the vote, the judiciary is the guardian of minorities against the majority.</li>
     <li><b>Economic.</b> The power that historically buys all the others. The new order disarms it at the root, and it deserves its own chapter.</li>
-    <li><b>Press and media.</b> The most dangerous of all for this system, because the whole of it rests on the people's score <em>reflecting the truth</em>, and the media are precisely the power capable of parting opinion from truth. Indeed, the power that in the old world rested on the legislature shifts here: if power truly resides in the people and the media shape their opinion, whoever dominates the media dominates the sovereign. That is why the law imposes <strong>diversity</strong> and breaks every monopoly: <strong>legal persons do not exist, and no natural person may hold more than 10% of the media</strong>, so that no single voice can, on its own, manufacture the people's opinion. Diversity and the audience filter credibility —a medium lives off advertising, advertising off the audience, and the audience off credibility—, but that filter yields truth only over a lucid public and with a layer of facts verifiable by all. And here the abyss appears: if that layer of facts is arbitrated by a machine, whoever controls the machine controls the very definition of the real.</li>
+    <li><b>Press and media.</b> The power capable of separating opinion from truth. In a system where the people’s vote determines the president’s continuation in office, their independence and plurality are essential. Diversity and the audience filter credibility —a medium lives off advertising, advertising off the audience, and the audience off credibility—, but that filter yields truth only over a lucid public and with a layer of facts verifiable by all. And here the abyss appears: if that layer of facts is arbitrated by a machine, whoever controls the machine controls the very definition of the real.</li>
   </ul>
 
   <div class="box red">
-    <h3>The greatest power of the new order: the press and the media</h3>
+    <h4>The greatest power of the new order: the press and the media</h4>
     <p>With the elected legislature gone, <strong>the power that once rested on it moves to the press and the media</strong>: in a system where power <em>truly</em> resides in the people, whoever shapes their opinion rules the sovereign. Hence the most delicate piece of the whole edifice: <strong>the law bets on diversity and multiplicity</strong> and forbids all concentration. <strong>Legal persons do not exist, and no natural person may control more than 10% of the media.</strong> With no single owner of the conversation, no voice can, on its own, manufacture the people's opinion —and, with it, their scoring. Thus the <strong>freedom of the press, television and media</strong> is guaranteed: no voice engrosses them and the state may not advertise in them.</p>
   </div>
 
@@ -135,95 +143,151 @@
 
   <p>And here lies the <strong>balance</strong> —and the intelligence— of the whole system. The ruler will defend the plurality of the media not out of virtue but out of <strong>self-preservation</strong>: since his life hangs on the people's monthly score, it is his own skin that depends on that score being <em>true</em> and not a manufactured mirage. A captive press could sink a good servant with a slander or save an incompetent with propaganda; in either case, the verdict would cease to measure service. And so the ruler himself —the one with most to lose— becomes the <strong>first guardian of a diverse press</strong>: only with plural, truthful media will the people's score truly match his effort to serve. The system does not appeal to his goodness; <strong>it aligns his fear with everyone's freedom</strong>.</p>
 
-  <h2>III. Property: lifelong usufruct</h2>
+  <h2 id="property">III. Property and economy</h2>
 
   <p>Here is the material foundation of all the rest. <strong>Private property</strong> is abolished at the root: in the new order <strong>nothing is owned —not even money—</strong>. What replaces it is <strong>lifelong usufruct</strong>: property belongs to all the people, and each person enjoys in life the full usufruct of whatever they accumulate, goods and money alike. The usufruct of money is one of <strong>free circulation</strong> —in life it is spent, moved and given away at no charge—; only what remains <strong>on deposit in the bank at the holder's death</strong> reverts to the commons. The incentive to produce and prosper stays intact —for decades you live off your effort— but at your death <strong>everything reverts to the commons</strong>. There is no inheritance.</p>
 
   <div class="box red">
-    <h3>No inheritance, no will</h3>
+    <h4>No inheritance, no will</h4>
     <p>Let it be said without euphemism: <strong>the state is the universal heir.</strong> Inheritance is abolished, and the will, as a legal institution, ceases to exist —no one writes one, no one reads one, no notary records one—. What a person held in life returns, in full, to the people they belonged to.</p>
   </div>
 
   <p>That does not condemn each generation to start from zero, but from <em>equality</em>. What reverts is split in two halves: one sustains the <strong>commons</strong> —infrastructure (highways, the rail network, official buildings, the army…) and the <strong>social shelters</strong> (with roof and food for all who need them, spartan on purpose and with the right to denounce their shortcomings), the wages of maintenance staff and the upkeep of the <strong>leaders</strong> and of the state's <strong>corps of auctioneers</strong>, all of it awarded by <strong>public, transparent auction</strong>—; the other is distributed as <strong>endowments</strong>, as many as there are people coming of age, appraised at equal value and allotted by lot, so that all begin adult life from the same starting line.</p>
 
-
   <p>Dynasties, quite simply, cannot compound. No one knows the day of their death, and whoever amassed a fortune did not do so by giving it away: their own hoarding nature keeps them from parting with it in time, so they die with their hands full —just when everything reverts—. Death is the great equaliser, and greed its unwitting accomplice. The paradox is perfect: the greedier the man, the less he leaves his own —he who clung hardest hands it all, in the end, to everyone.</p>
 
+  <h3>Circulation of patrimony</h3>
+
   <div class="box blue">
-    <h3>Turning usufruct into money</h3>
-    <p>In life, the usufruct <strong>cannot be transferred to another private party</strong>: the only way to turn it into money is to <strong>cede it to the state, which auctions it</strong>. And here lies the whole of it. <strong>At death, 100% of everything a person holds reverts to the commons —without exception: every property and every asset, down to the last coin in every bank account.</strong> Nothing is inherited, nothing is held back. <strong>And in life, the single thing that bears no levy of any kind is the free circulation of money:</strong> what you hold, you spend, give and move with zero charge. The only time the state takes a cut before death is when you choose to <em>convert</em> an asset into money —ceding it to the state to be auctioned—: <strong>50%</strong> on real estate, vehicles, stores of value (gold, jewellery, art and collections) exclusive rights (copyright, intellectual property and trademarks) and <strong>stakes in corporations</strong> (the usufruct of part of a company with real assets); <strong>10%</strong> only on <strong>risk shares</strong>, which are a bet. Nothing else is ever taxed —and whatever money that conversion leaves in your hands will itself revert, 100%, at your death, like all the rest. Housing —a scarce, fixed good, the root of everyone's shelter— and vehicles are thus recycled through the commons and kept accessible, their hoarding taxed heavily; the risk share is barely taxed, to reward whoever risks capital on something new. <strong>Stores of pure wealth —gold, jewellery, art, collections— and exclusive rights —copyright, patents, trademarks— are treated exactly like real estate</strong>, and for the same reason. The first are accumulation without production, the quietest vaults of privilege; the second are monopolies by nature —an exclusive claim over a work, an invention or a name— which, left perpetual and heritable, breed the longest-lived dynasties of all. Taxed at 50% and reverting to the commons at death like everything else, no one can sit on a hoard of gold or found an empire of patents and brands: what one amasses feeds its holder for a lifetime and then passes to all. Every transaction feeds the commons, and liquidating to found a dynasty becomes, in passing, a terrible deal. And, at a stroke, the entire <strong>tax-collection bureaucracy and that of pensions and benefits</strong> disappears: the commons is fed not by taxes but by what reverts and is auctioned, and the universal floor makes subsidies and pensions unnecessary.</p>
-  </div>
+    <h4>Turning usufruct into money</h4>
+    <p>In life, the usufruct <strong>cannot be transferred to another private party</strong>: the only way to turn it into money is to <strong>cede it to the state, which auctions it</strong>. And here lies the whole of it. <strong>At death, 100% of everything a person holds reverts to the commons —without exception: every property and every asset, down to the last coin in every bank account.</strong> Nothing is inherited, nothing is held back. <strong>And in life, the single thing that bears no levy of any kind is the free circulation of money:</strong> what you hold, you spend, give and move with zero charge. The only time the state takes a cut before death is when you choose to <em>convert</em> an asset into money —ceding it to the state to be auctioned—: <strong>50%</strong> on real estate, vehicles, stores of value (gold, jewellery, art and collections), exclusive rights (copyright, intellectual property and trademarks) and <strong>stakes in corporations</strong> (the usufruct of part of a company with real assets); <strong>10%</strong> only on <strong>risk shares</strong>, which are a bet. Nothing else is ever taxed —and whatever money that conversion leaves in your hands will itself revert, 100%, at your death, like all the rest.</p>
+  <p>Housing —a scarce, fixed good, the root of everyone's shelter— and vehicles are thus recycled through the commons and kept accessible, their hoarding taxed heavily; the risk share is barely taxed, to reward whoever risks capital on something new. <strong>Stores of pure wealth —gold, jewellery, art, collections— and exclusive rights —copyright, patents, trademarks— are treated exactly like real estate</strong>, and for the same reason. The first are accumulation without production, the quietest vaults of privilege; the second are monopolies by nature —an exclusive claim over a work, an invention or a name— which, left perpetual and heritable, breed the longest-lived dynasties of all. Taxed at 50% and reverting to the commons at death like everything else, no one can sit on a hoard of gold or found an empire of patents and brands: what one amasses feeds its holder for a lifetime and then passes to all.</p><p>Every transaction feeds the commons, and liquidating to found a dynasty becomes, in passing, a terrible deal. And, at a stroke, the entire <strong>tax-collection bureaucracy and that of pensions and benefits</strong> disappears: the commons is fed not by taxes but by what reverts and is auctioned, and the universal floor makes subsidies and pensions unnecessary.</p></div>
 
   <div class="box red">
-    <h3>The informer</h3>
+    <h4>The informer</h4>
     <p>The only lawful way to turn property into money is the state auction; selling off-circuit is forbidden. But no inspectorate polices it —every buyer does. The offence falls on one person only: <strong>the last seller, whoever sells or tries to sell off-circuit and can be proven to have done so</strong> —never the buyer, never any earlier hand the good passed through. The buyer may denounce that seller at any time, even years later, with proof. If the breach is proven, the good is confiscated —together with as many of the offender's other assets as it takes, surrendered or seized— and all of it auctioned up to <strong>ten times</strong> the smuggled good's auction value, or until the offender's estate runs out, whichever comes first: <strong>half to the state, half to the informer</strong>, and any residue returned to the offender. If their estate falls short of the tenfold sum, they remain a <strong>debtor of the state</strong>, with one year to settle the difference on pain of being declared a <strong>criminal</strong> and expelled. A buyer never offends by buying; the good taints only when they, in turn, try to sell it off-circuit —and then it is they who have become that last seller. No black market can hold when the seller can never trust the buyer, who stands to gain half of a tenfold penalty by talking. And if the seller has <strong>died</strong>? Then there is no one left to denounce, but the buyer may shed the good <strong>without punishment</strong>: they <strong>donate it to the state</strong>, which appraises it, puts it to auction and awards them <strong>10% of its value</strong>.</p>
   </div>
 
   <div class="box blue">
-    <h3>The auctions</h3>
+    <h4>The auctions</h4>
     <p>Whoever puts a good up for auction sets its <strong>reserve price</strong> —except when the good comes from a <strong>seizure for a crime</strong>—, and bidding is always <strong>upward</strong>. Goods inherited by the state are appraised by the <strong>state corps of appraisers</strong> and go to upward auction from that value; if no one bids the minimum, they are re-auctioned at <strong>−10%</strong>, and so on until they are placed. A winning bidder who fails to complete the purchase is <strong>barred for a year</strong> from all auctions; no one polices that ban, but if within that year they again fail to close an auction, the penalty is to be declared a <strong>criminal</strong> and expelled. <strong>Low-value items</strong>, whose threshold is set annually, may be grouped into <strong>lots</strong> until they reach that minimum.</p>
   </div>
 
   <div class="box blue">
-    <h3>The appraisers and the experts</h3>
+    <h4>The appraisers and the experts</h4>
     <p>The <strong>corps of appraisers</strong> sets the <strong>value</strong> of all that goes to auction —what reverts to the common, what is donated, the floor of each bid—, so that none starts from an arbitrary number; and it is ordered in <strong>levels</strong> by the value of the goods, with a single yardstick: the <strong>hammer price</strong>. Each good receives a <strong>multiple appraisal</strong> —several value it at once—, and, once sold, each appraiser's closeness to the final price earns <strong>points</strong>. One rises by score: the <strong>highest-scoring</strong> of each group becomes its <strong>allocator</strong> and, when goods or lots arrive, decides whether they fall in their group's range, a higher one or a lower one, and routes them; if they get it <strong>right</strong>, they enter the <strong>next group</strong>, and if they get it <strong>wrong</strong>, they return as an appraiser to their own. In the lowest group, the <strong>lowest-scoring</strong> is expelled and a volunteer from the <strong>waiting list</strong> enters. To be an appraiser it is enough to be a <strong>citizen</strong>: no qualification or training is required, only a <strong>good clinical eye</strong>. So the appraiser's interest is to be right, not to favour: under-valuing for a friend —or tipping off their partner— would pull them from the hammer price and sink them.</p>
     <p>Each level earns a <strong>state salary 10% higher</strong> than the one below. And the appraiser <strong>keeps only the goods they had on entry</strong>: while serving they <strong>may not increase their patrimony</strong>, so they cannot profit from what they appraise. On leaving the corps they regain their <strong>freedom to accumulate</strong>.</p>
     <p>The <strong>expert assessment</strong>, by contrast, needs no bureaucracy of its own to watch it. In each conflict it is the <strong>responsible office-holder who chooses the firm that assesses</strong>, and since their <strong>neck</strong> rides on the soundness of the finding, they choose well. The state's expertise is secured by the same spring as everything else: the fear of the one who answers.</p>
   </div>
 
+  <p><strong>Renting is illegal</strong>, though tolerated. But the tenant must go in with open eyes: on the landlord's death the —unlawfully— let property passes to the state <strong>with everything inside it</strong>, the tenant's own belongings included. There is no inheritance to wait on and no lease the state will honour.</p>
+
+  <h3>Corporations, currency and public accounts</h3>
+
   <div class="box blue">
-    <h3>Corporations</h3>
+    <h4>Corporations</h4>
     <p>Nor is a company a person: there is no legal person, so the corporation owns nothing and answers for nothing. What exists are natural persons who hold its parts. A <strong>stake</strong> gives the usufruct of part of a corporation with <strong>real assets</strong> —real estate, vehicles…— and so receives the <strong>same treatment as real estate</strong>. Alongside it is the <strong>share</strong>: a <strong>risk bet</strong>, with no backing in assets, which the order <strong>encourages</strong> by taxing it lightly, so that someone will risk capital on what is new. Both carry a right to their <strong>yield</strong>, which is not taxed. <strong>Management</strong> is exercised by a <strong>manager elected in proportion to the stakes</strong>, never by a faceless body.</p>
     <p>Liability is <strong>limited to the value of what was put in</strong>, with <strong>compulsory insurance</strong> answering for harm to third parties: no one hides behind a company, but no one risks more than they put in. Every <strong>transfer</strong> is made by <strong>auction upward</strong>: on turning it into money, the state keeps <strong>50%</strong> of a stake —as of real estate— and only <strong>10%</strong> of a share —to reward the risk—. On the holder's <strong>death</strong>, everything <strong>reverts to the state</strong> and is auctioned again. There is <strong>no general cap</strong> —one may hold an entire company— and no concentration is inherited: it dies with its holder.</p>
   </div>
 
   <div class="box red">
-    <h3>Essential sectors</h3>
+    <h4>Essential sectors</h4>
     <p>The one exception to the "no cap" is the <strong>essential sectors</strong> —water, energy, food and any so declared— and the <strong>media</strong>: in them no one may control more than <strong>50%</strong> —<strong>10%</strong> in the media—. And where the market threatens to close, the <strong>state may enter to compete</strong> and regulate it. That activity is left to no faceless hand: it is run by an <strong>authority</strong> who answers for their management to their hierarchical superior and, ultimately, to the <strong>president</strong>, the only one who answers with his life in the people's monthly evaluation. Intervening in <strong>monopolistic practices</strong> is, in fact, one of the functions of the <strong>supreme authority</strong>: if a corporation attempts to monopolise, the <strong>president</strong>, representing the state, may use the <strong>state's resources</strong> to <strong>diversify and widen the supply</strong> and <strong>bring down abusive prices</strong>; and the citizens' <strong>monthly evaluation</strong> will say whether they did it well or badly. If goods and services end up monopolised and their price inflated, the president pays for it <strong>with their neck</strong>.</p>
   </div>
 
   <div class="box blue">
-    <h3>The currency</h3>
+    <h4>The currency</h4>
     <p>The currency is <strong>issued by the state</strong>, and by it alone. The state presents its <strong>budgets</strong> and holds to them —with a <strong>contingency line</strong>—, so that it spends no more than it has. Money is <strong>issued according to the population's demand</strong>, and every issuance is <strong>recorded in the public accounts</strong>, in plain sight: so no one can print in excess in the shadows, and inflation ceases to be invisible. And for monetary policy the <strong>president</strong> answers in the end: if it is not sound, he pays for it with his <strong>neck</strong> in the people's monthly evaluation.</p>
   </div>
 
-  <p><strong>Renting is illegal</strong>, though tolerated. But the tenant must go in with open eyes: on the landlord's death the —unlawfully— let property passes to the state <strong>with everything inside it</strong>, the tenant's own belongings included. There is no inheritance to wait on and no lease the state will honour.</p>
+  <div class="box blue">
+    <h4>Accounts and awards</h4>
+    <p>The <strong>state's accounts are public</strong> and exhaustive, open on the internet so that anyone may audit any income or expense. No <strong>advertising item</strong>, direct or indirect, may appear in them. <strong>Works contracts</strong> are auctioned <strong>upward</strong> with a public specification —starting from a minimum, the state raising the sum it will commit—. Compliance with the specification is verified by <strong>two groups of technicians</strong>, one for the awardee and one for the state; in case of disagreement the <strong>courts</strong> decide, and may call in a third group. Whoever breaches the specification is penalised according to the specification itself.</p>
+  </div>
+
+  <h2 id="citizenship">IV. Nationality and citizenship</h2>
+
+  <p>The whole order needs to know what each person is before it. People are ranked by their relation to the new order, in two great groups —<strong>foreigners</strong> and <strong>nationals</strong>— and on a ladder that runs from the newcomer to the president. It is no caste: no one is fixed where they were born, and every level is won or lost by what one does.</p>
+
+  <h3>Foreigners</h3>
+
+  <ul class="powers">
+    <li><b>Expelled.</b> The one condemned for a crime, whether national or not —if national, they <strong>lose their nationality</strong>—. They may apply for a <strong>one-year visa</strong> as a second-class citizen, by <strong>lottery</strong> and <strong>only with the places left</strong> after the immigrants' have been awarded.</li>
+    <li><b>Immigrant.</b> The foreigner, not expelled, who applies to enter, by <strong>lottery within the annual quota</strong>, on a <strong>one-year visa</strong> as a <strong>second-class citizen</strong> —with <strong>priority</strong> over expelled applicants—. During that year they are <strong>obliged to acquire the usufruct of at least one property</strong>, which makes them a <strong>first-class citizen</strong> and earns an <strong>indefinite visa</strong>; they must then <strong>keep that status</strong>. Failing either obligation turns them into a <strong>criminal</strong> and expels them.</li>
+    <li><b>Tourist.</b> The foreigner belonging to neither of the preceding categories who, on entering, <strong>signs an express acceptance of the country's rules —the death penalty included—</strong> and obtains an <strong>indefinite visa</strong>. A tourist caught sleeping in the street pays a <strong>fine of twenty times the average lodging</strong>; if it goes unpaid, they are declared <strong>expelled</strong> and expelled.</li>
+  </ul>
+
+  <div class="box grey">
+    <h4>The second chance</h4>
+    <p>Everyone has the right to err and to a <strong>second chance</strong>, but that second chance <strong>takes no preference over those who have not had a first</strong>. Thus <strong>expelled nationals</strong> may enter the <strong>annual immigrant quota</strong> if places remain, ahead of <strong>expelled foreigners</strong>, but <strong>never ahead of those applying to immigrate for the first time</strong>. A national who re-enters by this route does so as a <strong>second-class citizen</strong>.</p>
+  </div>
+
+  <h3>Nationality</h3>
+
+  <p>Children of a national mother are nationals by birth. Children of immigrants with provisional nationality acquire full nationality on coming of age. Nationalisation by patrimony is also possible.</p>
+
+  <div class="box red">
+    <h4>Children of immigrants</h4>
+    <p>An immigrant’s nationality is provisional. Their minor children are second-class citizens and, on reaching the age of majority, automatically become national citizens, with their endowment.</p>
+  </div>
+
+  <div class="box blue">
+    <h4>Nationalisation by patrimony</h4>
+    <p>There is a direct route to nationality, apart from the lottery and the quota. The foreigner <strong>not expelled</strong> who <strong>accepts the new order</strong> and <strong>cedes the whole of their patrimony to the state</strong> —keeping its <strong>lifelong usufruct</strong>— enters at once as a <strong>citizen</strong>, provided that at least one <strong>real-estate property</strong> figures among those assets. They take no place in the quota: they pay their way in. Like any citizen, from the first month they take on the <strong>alcohol and drugs check</strong> and its consequences.</p>
+  </div>
+
+  <h3>Classes of citizenship</h3>
+
+  <ul class="powers">
+    <li><b>Second-class citizen.</b> Any national who does not hold real estate in usufruct, as well as immigrants and readmitted expelled persons during their annual visa and the minor children of immigrants with provisional nationality. They have the common floor, social assistance and a canteen with balanced meals, but <strong>may not vote</strong>. An adult national returns to second class on losing the usufruct of their last property; they may work, earn a wage and acquire another at auction to regain first-class status. Immigrants are subject to the obligation to retain first-class status.</li>
+    <li><b>First-class citizen.</b> A national or immigrant who holds at least one real-estate property in usufruct. They have the <strong>right to vote</strong> and to <strong>stand as a candidate</strong> for public service. Nationals receive an endowment on coming of age unless they have already acquired property: even a minor can attain first-class status and the vote this way, but is then excluded from the endowment at 18.</li>
+    </ul>
+
+  <div class="box grey">
+    <h4>The endowment</h4>
+    <p>On coming of age, every national is entitled to an <strong>endowment</strong> —which includes at least one property— awarded by <strong>lottery</strong>. The draw is held on 1 January; <strong>three months before</strong>, two numbered lists of equal length are published: those who will come of age and the endowments. In the manner of the ONCE lottery, <strong>a single number</strong> is drawn in public, that of the first chooser: the winner picks an endowment, and with that all the awards are settled, for each next person on the list receives the endowment following the one chosen, and so on. <strong>Properties</strong> —homes, premises and land— always outnumber the people, so the endowment is always guaranteed; <strong>there is no limit on children</strong>. Those who attained first-class status before coming of age by acquiring real estate in usufruct are excluded from the draw.</p>
+  </div>
+
+  <h2 id="welfare">V. Rights, duties and coexistence</h2>
 
   <p>That common floor is not merely a bed and a plate. The new order guarantees to all, equally and unconditionally, four essential goods —<strong>food, shelter, legal defence and social assistance the state is obliged to provide</strong>— and reserves one more, <strong>full healthcare</strong>, for <strong>healthy citizens</strong>. <strong>Food and shelter</strong> are <strong>dignified, never lavish</strong>: they save you from dying of hunger and cold, but are spartan on purpose, because the distance between that floor and the good life is the incentive. <strong>Legal defence</strong>, by contrast, is <strong>never stinted</strong>: it is <strong>universal and free</strong>, each person chooses their lawyer and the state pays, so that before the law the poor are worth as much as the rich —it would be pointless to defuse the power of money if it could then buy better lawyers—. <strong>Healthcare is private</strong> —centres and doctors competing on quality— and <strong>freely chosen</strong>, but <strong>its cost is borne by the state only for healthy citizens</strong>. Personal freedom remains intact: anyone may smoke or neglect their weight, but then they are not a healthy citizen and <strong>pay for their own healthcare</strong>, for one cannot ask the state to cover the cost of a chosen harm.</p>
 
   <p>One last objection remains, that of comfort: if the safety net were comfortable, no one would move and society would stall. That is why the floor is <strong>dignity, never comfort</strong>: a communal dormitory and canteen save you from dying, but they are spartan. That distance between the floor and the good life <em>is</em> the incentive. And the entrepreneur does not vanish: he builds for his own life —which he enjoys in full—, for the honour and the name that do endure beyond death, and with a starting endowment that everyone receives, which democratises enterprise instead of reserving it for heirs.</p>
 
-  <h2>IV. The classification of persons</h2>
+  <div class="box grey">
+    <h4>The shelter</h4>
+    <p>The second-class citizen —by themselves or through their social worker— <strong>registers at a state shelter</strong>, where a <strong>dignified room</strong> is assigned to them. They may not change their registration for <strong>30 days</strong>. No one will clean or maintain their room, but they will have the <strong>necessary implements</strong> and <strong>communal washers and dryers</strong>. The canteens are <strong>self-service</strong>, with the duty to clear one's tray. If their room becomes <strong>unsanitary</strong>, they receive a <strong>warning</strong> and counsel from the social service, with notice that a <strong>repeat may be deemed a crime</strong>. The social service's assessment will determine whether a <strong>caregiver</strong> should be assigned, at the state's expense.</p>
+  </div>
 
-  <p>The whole order needs to know what each person is before it. People are ranked by their relation to the new order, in two great groups —<strong>foreigners</strong> and <strong>nationals</strong>— and on a ladder that runs from the newcomer to the president. It is no caste: no one is fixed where they were born, and every level is won or lost by what one does.</p>
-
-  <h3>Foreigners</h3>
-  <ul class="powers">
-    <li><b>Expelled.</b> The one condemned for a crime, whether national or not —if national, they <strong>lose their nationality</strong>—. They may apply for a <strong>one-year visa</strong> as a second-class citizen, by <strong>lottery</strong> and <strong>only with the places left</strong> after the immigrants' have been awarded.</li>
-    <li><b>Immigrant.</b> The foreigner, not expelled, who applies to enter, by <strong>lottery within the annual quota</strong>, on a <strong>one-year visa</strong> as a <strong>second-class citizen</strong> —with <strong>priority</strong> over expelled applicants—. During that year they are <strong>obliged to acquire the usufruct of at least one property</strong>, which makes them a <strong>first-class citizen</strong> and earns an <strong>indefinite visa</strong>; they must then <strong>keep that status</strong>. Failing either obligation turns them into a <strong>criminal</strong> and expels them.</li>
-    <li><b>Tourist.</b> The foreigner, not expelled, who on entering <strong>signs an express acceptance of the country's rules —the death penalty included—</strong> and obtains an <strong>indefinite visa</strong>. A tourist caught sleeping in the street pays a <strong>fine of twenty times the average lodging</strong>; if it goes unpaid, they are declared <strong>expelled</strong> and expelled.</li>
-  </ul>
-
-  <h3>Nationals</h3>
-  <ul class="powers">
-    <li><b>Second-class citizen.</b> Every <strong>child of a national woman</strong>, the <strong>minor children of an immigrant</strong> with provisional nationality, and also <strong>immigrants</strong> and <strong>readmitted expelled</strong> while their annual visa lasts. They have the common floor —shelter, food, legal defence, a <strong>social worker</strong> the state is obliged to assign them, and a <strong>social canteen with balanced meals</strong>—, but <strong>no vote</strong>. One is <strong>born second-class</strong> and rises to citizen on coming of age; as an adult one <strong>falls back</strong> to second-class on putting one's only property up for auction (out of need, ruin or choice). It is no caste and no sentence: one can <strong>work, earn a wage and buy a property at auction</strong> to become a citizen again. Even a <strong>minor</strong> may reach citizenship and the <strong>vote</strong> early by acquiring the <strong>usufruct of a real-estate property</strong>; but this <strong>excludes them from the endowment</strong> at 18.</li>
-    <li><b>Citizen.</b> Any person who <strong>comes of age</strong> with a mother who is <strong>national or a citizen</strong>: they acquire <strong>nationality</strong> and the <strong>endowment</strong> —with its property—, and, having patrimony, are <strong>first-class citizens</strong>: they gain the <strong>vote</strong> and the right to <strong>stand as a candidate</strong>. Each month they undergo an <strong>alcohol and drugs check</strong>, scheduled and announced, which they must pass —they may request a <strong>parallel check</strong> if it is due to medication—. Failing to appear or to pass it is a <strong>warning</strong>; the <strong>accumulation of two warnings</strong> automatically turns them into a <strong>criminal</strong> and expels them.</li>
-    <li><b>Healthy citizen.</b> The citizen who <strong>voluntarily</strong> opts into public healthcare and passes the <strong>monthly checks for smoking and overweight</strong>, scheduled and announced. Failing to appear or to pass a check is a <strong>warning</strong>; <strong>two warnings</strong> exclude them from the group <strong>for a year</strong>. The healthy citizen has the right to have the state <strong>bear the full cost of their healthcare</strong>.</li>
-  </ul>
+  <div class="box grey">
+    <h4>Sleeping in public</h4>
+    <p>Anyone sleeping in the street is identified. Tourists are subject to the fine and the consequences of non-payment specified under their status. Other non-citizens who sleep in public are expelled as criminals. Second-class citizens may not sleep in the street: they have access to shelters and must comply with their residence obligations.</p>
+  </div>
 
   <div class="box red">
-    <h3>Immigration</h3>
-    <p>For the immigrant it is not enough to enter: their nationality is <strong>provisional</strong>. Within the visa year they must <strong>acquire the usufruct of at least one property</strong> to become a <strong>first-class citizen</strong> and obtain the <strong>indefinite visa</strong>, and then <strong>keep that status</strong>; failing either obligation turns them into a <strong>criminal</strong> and expels them. Their <strong>children</strong>, by contrast, on reaching the <strong>age of majority</strong> become <strong>national citizens automatically</strong>, with their <strong>endowment</strong>.</p>
+    <h4>Coexistence</h4>
+    <p>When a <strong>second-class citizen</strong> accumulates <strong>ten or more complaints</strong> from other second-class citizens —whatever the reason—, they are given the <strong>list of complainants</strong> and have <strong>one month</strong> to settle the disputes and get the complaints withdrawn. If, after that term, they still carry ten or more, they are declared a <strong>criminal</strong> and expelled.</p>
   </div>
 
-  <div class="box blue">
-    <h3>Nationalisation by patrimony</h3>
-    <p>There is a direct route to nationality, apart from the lottery and the quota. The foreigner <strong>not expelled</strong> who <strong>accepts the new order</strong> and <strong>cedes the whole of their patrimony to the state</strong> —keeping its <strong>lifelong usufruct</strong>— enters at once as a <strong>citizen</strong>, provided that at least one <strong>real-estate property</strong> figures among those assets. They take no place in the quota: they pay their way in. Like any citizen, from the first month they take on the <strong>alcohol and drugs check</strong> and its consequences.</p>
+  <div class="box grey">
+    <h4>Education</h4>
+    <p>Education is <strong>compulsory and free until the age of 16</strong> —including the <strong>canteen</strong> and <strong>school materials</strong>—, and <strong>voluntary thereafter</strong>. The state covers it for every national, whether <strong>second-class or citizen</strong>.</p>
   </div>
+
+  <h3>Healthcare and health checks</h3>
+
+  <ul class="powers"><li><b>Healthy citizen.</b> A citizen who voluntarily asks the state to cover their healthcare and passes the <strong>monthly checks for smoking and overweight</strong>, scheduled and announced. Failing to attend or pass results in a warning; two warnings exclude them from the group for one year.</li>
+  <li><b>Autolytic citizen.</b> A person who does not apply for healthy status or is excluded from that group. They pay for their own healthcare.</li></ul>
+
+  <div class="box red"><h4>Alcohol and drug checks</h4><p>All citizens must attend and pass a scheduled, announced monthly alcohol and drug check. They may request a parallel test if a result is due to medication. Failing to attend or pass results in a warning; two warnings result in classification as a criminal and expulsion.</p></div>
+
+  <h2 id="authorities">VI. Authorities and public service</h2>
 
   <p>Above the citizens rises the ladder of <strong>public service</strong>. Only a <strong>first-class citizen</strong> —one with patrimony— may climb it, and does so <strong>voluntarily</strong>, standing as a <strong>candidate</strong>: they place their whole patrimony at the administration's disposal, though they <strong>go on enjoying and enlarging it</strong> until appointed to an office, and may <strong>withdraw their candidacy</strong> whenever they wish, before accepting a post. Candidacy means accepting the system of promotion and, should it come to the presidency, <strong>pledging one's own life</strong>. Appointed to fill a vacancy, the candidate may still accept or withdraw; if they accept, they <strong>cede their whole patrimony to the state</strong>.</p>
 
-  <p>The people <strong>do not score every rung</strong>: each month they evaluate <strong>the president alone</strong>, the only one who lives under the <strong>mortal bond</strong>. The other offices answer to <strong>whoever appoints them</strong> —who does not dismiss them, but can send them down by raising another in their place—, and while serving they <strong>donate their patrimony to the state</strong> and may acquire none. Each vacancy —by retirement, death or resignation— is filled or <strong>amortised</strong> by the immediate superior, by <strong>appointment</strong> or by <strong>swap</strong>, and the choice may fall on another authority or on a candidate. The superior chooses and swaps <strong>only its immediate subordinates</strong>, and may <strong>amortise</strong> posts down to a minimum of <strong>five</strong> or <strong>create</strong> them up to a maximum of <strong>twenty</strong>. A <strong>promotion</strong> to a higher level is <strong>not refusable</strong>, nor is the <strong>swap it entails</strong>; only a designation to fill a vacancy of <strong>equal or lower</strong> level may be refused. The <strong>vice-president</strong> is bound to assume the <strong>presidency</strong> when it falls vacant; the vice-presidency the president fills by appointment. And whoever <strong>resigns</strong> —the president, only up to the day before the evaluation— drops to <strong>second-class citizen</strong>, with nothing of what was donated returned.</p>
+  <h3>Hierarchy</h3>
+
+  <p>Each authority answers to their immediate superior, who chooses their subordinates and may replace them by swap. While in office, they may not acquire patrimony.</p>
 
   <ul class="powers">
     <li><b>Mayor.</b> From 1 to 100,000 nationals in charge.</li>
@@ -235,98 +299,71 @@
 
   <p>This ladder is laid over <strong>today's territorial divisions</strong>: each takes the name its <strong>population</strong> warrants. A great city like New York, by headcount, would be no mayoralty but a <strong>secretariat</strong>. Each authority, from the vice-president down to the governors, commands directly a <strong>minimum of five and a maximum of twenty</strong> authorities of the level below; the offices of <strong>president and vice-president are unique</strong>.</p>
 
+  <div class="box blue"><h4>Vacancies and appointments</h4><p>When a vacancy arises through retirement, death or resignation, the immediate superior decides whether to fill or abolish the post, within the established staffing limits. The post may be filled by appointment or swap, choosing another authority or a candidate.</p><p>Promotion to a higher level is compulsory, as is the corresponding swap. An authority may refuse appointment to a vacancy at an equal or lower level. A candidate retains the right to withdraw before accepting office.</p><p>When the presidency falls vacant, the vice-president must assume it. The president fills the vice-presidency by appointment.</p></div>
+
   <div class="box red">
-    <h3>Promotion by swap</h3>
+    <h4>Promotion by swap</h4>
     <p>There is <strong>no dismissal</strong>: no one is removed from an office and turned back out. The only downward move is the reverse of a <strong>promotion</strong>. When an authority wants to change a subordinate, they do not fire them: they <strong>raise another in their place</strong>, and the one relieved <strong>swaps</strong>, descending into the post the riser leaves. So command runs down the ladder too, but always as the counterpart of someone rising. Each authority chooses and swaps its immediate subordinates, and hence its interest in surrounding itself with the most <strong>competent</strong>: it answers for the whole it commands.</p>
   </div>
 
   <div class="box red">
-    <h3>The descent</h3>
-    <p>The one who falls does not look for an empty chair: they take the one left by <strong>whoever rises to replace them</strong>, and that replacement is <strong>chosen by their immediate superior</strong>, not by population. Each authority commands <strong>only its immediate inferiors</strong>: the <strong>governor</strong> replaces their <strong>mayors</strong>, the <strong>secretary</strong> their governors, the <strong>vice-president</strong> their secretaries, and the <strong>president</strong> only the vice-president. No one is cast out of service by another's decision: one only <strong>swaps</strong> downward, or leaves by voluntary <strong>resignation</strong> —and then to second-class citizen— or by <strong>withdrawal of candidacy</strong>.</p>
+    <h4>The descent</h4>
+    <p>Both authorities assume all the powers of their new posts, including the right to choose and replace their respective immediate subordinates. Thus a swap may trigger cascading changes at lower levels.</p>
     <p>So a high office cannot touch a low one directly: it influences it <strong>indirectly</strong>. If the <strong>president</strong> dislikes a <strong>mayor</strong>, he may <strong>say so publicly</strong>; and if the governor does not replace him, the secretary may replace the governor, the vice-president the secretary and, in the last resort, the president the vice-president. The pressure runs down the chain link by link, but each answers only to their immediate superior.</p>
     <p>When the replacement chosen is a <strong>candidate</strong> —and not another authority—, there is no post to swap into: the one relieved becomes a <strong>candidate</strong> themselves and <strong>acquires that candidate's patrimony</strong>. They may then <strong>withdraw the candidacy and keep that patrimony</strong>, leaving service as a <strong>first-class citizen</strong> —a candidate's patrimony always includes a property—. This can amount to an <strong>incentive</strong> to public service: even the one finally displaced leaves with a patrimony —that of their replacement—, so that serving never means ruin.</p>
     <p>On descending, the <strong>allowance falls with the office</strong> —that of the new, lower level—. While serving they still may neither hold nor acquire property, and they <strong>may rise again</strong> by the ordinary paths: their fall may have been a superior's mistake.</p>
   </div>
 
   <div class="box grey">
-    <h3>The allowance</h3>
+    <h4>The allowance</h4>
     <p>The office-holder's monthly allowance is a <strong>ceiling, not cumulative</strong>, and <strong>may not go toward acquiring property</strong> —no authority owns real estate while serving—. The state pays their <strong>transport and services</strong> bills up to that ceiling; <strong>legal defence</strong> —free for all— and <strong>healthcare</strong> —free if they are a healthy citizen— are not counted there.</p>
     <p>Every allowance is reckoned from the <strong>mayor's</strong>: each level is assigned a <strong>monthly spending ceiling</strong> <strong>50% higher</strong> than the one just below it. The mayor's <strong>never falls</strong>; and if <strong>candidates run short</strong>, it <strong>rises by 10%</strong> —and with it all the rest— until public service is attractive enough to be filled. So the pay of power is set by the <strong>scarcity of those willing to wield it</strong>, not by power itself.</p>
   </div>
 
   <div class="box red">
-    <h3>Crime and punishment</h3>
-    <p>With the state meeting basic needs, <strong>no one needs to commit a crime</strong>: whoever does, does so out of vice, and cannot plead exclusion where there is equality of opportunity. That is why punishment does not seek to re-educate, but to protect the victim. Whoever commits a crime is tried; with a final sentence they are acquitted or declared a <strong>criminal</strong>, and the penalty is graded by the harm. If the victim <strong>died</strong>, the penalty is <strong>death</strong>. If there was <strong>permanent injury or physical sexual assault</strong>, the <strong>victim chooses</strong> between <strong>expulsion and death</strong>. If the harm was to the <strong>common patrimony</strong> —an arsonist, say—, the minimum penalty is <strong>expulsion</strong>, and a <strong>jury</strong> decides whether to apply death. If the crime was <strong>economic</strong>, the penalty is <strong>a hundred times the harm</strong>. The expelled cease to be nationals, with no preference for re-entry. If the criminal is <strong>male</strong>, only he is expelled. If a <strong>national woman</strong>, only she as well: her minor children become <strong>second-class citizens</strong> until they come of age. If a <strong>foreign woman</strong>, she is expelled <strong>together with her children who are not citizens</strong>; and if an <strong>immigrant mother</strong> is sentenced to death, her children are expelled.</p>
+    <h4>Resignation</h4>
+    <p>An authority may <strong>resign at any time</strong>; the president may do so only up to the day before the monthly evaluation. A person who resigns becomes a second-class citizen without recovering the patrimony ceded to the state.</p>
   </div>
 
   <div class="box red">
-    <h3>Minors</h3>
+    <h4>Retirement</h4>
+    <p>On turning <strong>65</strong>, the office-holder may <strong>re-enlist</strong> with a <strong>10% increase</strong>, or <strong>retire</strong>: they then become a <strong>citizen</strong> and keep their <strong>monthly allowance for life</strong> —so long as they meet the requirements of a citizen—, with <strong>75%</strong> for the widow or widower; and, unlike the serving official, may <strong>accumulate property freely</strong>, for at that age whatever they accumulate will soon revert to the common. Re-enlistment binds for <strong>at least a year</strong>: whoever resigns after 65 without having turned 66 loses that 10%. Once 66, they may leave the post whenever they wish —keeping that 10%— or stay on.</p>
+  </div>
+
+  <h2 id="justice">VII. Justice and institutional safeguards</h2>
+
+  <div class="box red">
+    <h4>Crime and punishment</h4>
+    <p>With the state meeting basic needs, <strong>no one needs to commit a crime</strong>: whoever does, does so out of vice, and cannot plead exclusion where there is equality of opportunity. That is why punishment does not seek to re-educate, but to protect the victim. Whoever commits a crime is tried; with a final sentence they are acquitted or declared a <strong>criminal</strong>, and the penalty is graded by the harm. If the victim <strong>died</strong>, the penalty is <strong>death</strong>. If there was <strong>permanent injury or physical sexual assault</strong>, the <strong>victim chooses</strong> between <strong>expulsion and death</strong>. If the harm was to the <strong>common patrimony</strong> —an arsonist, say—, the minimum penalty is <strong>expulsion</strong>, and a <strong>jury</strong> decides whether to apply death. If the crime was <strong>economic</strong>, the penalty is <strong>a hundred times the harm</strong>. The expelled cease to be nationals, with no priority on re-entry over first-time immigration applicants. If the criminal is <strong>male</strong>, only he is expelled. If a <strong>national woman</strong>, only she as well: her minor children become <strong>second-class citizens</strong> until they come of age. If a <strong>foreign woman</strong>, she is expelled <strong>together with her children who are not citizens</strong>; and if an <strong>immigrant mother</strong> is sentenced to death, her children are expelled.</p>
+  </div>
+
+  <div class="box red">
+    <h4>Minors</h4>
     <p><strong>Crimes against a minor.</strong> Here the victim is in no condition to choose the penalty, so the <strong>judge</strong> decides: for a grave crime —violence, abuse or sexual assault— the penalty is <strong>capital</strong>, with no choice; the rest follow the ordinary scale, aggravated.</p>
     <p><strong>Crimes between minors.</strong> The adult scale does not apply, for the minor has not yet received the endowment nor entered the pact: it is the one case where <strong>re-education</strong> has a place. The judge determines whether there is a crime; if there is, the minor enters a regime of <strong>corrective tutelage</strong> until coming of age, exercised by the <strong>parents and/or the social service</strong>. In grave cases the parents <strong>lose parental custody</strong>, which passes to the <strong>state</strong> and is tutored by the social service. On reaching majority, a <strong>clean slate</strong>; but reoffending as an adult brings the full scale with no mitigation.</p>
   </div>
 
   <div class="box grey">
-    <h3>Appeal</h3>
+    <h4>Appeal</h4>
     <p>The condemned may <strong>appeal up to twice</strong>. At each appeal, if the penalty is <strong>economic or patrimonial</strong> it <strong>increases by 10%</strong>; if it is <strong>expulsion or death</strong>, it cannot be increased.</p>
   </div>
 
-  <div class="box grey">
-    <h3>The second chance</h3>
-    <p>Everyone has the right to err and to a <strong>second chance</strong>, but that second chance <strong>takes no preference over those who have not had a first</strong>. Thus <strong>expelled nationals</strong> may enter the <strong>annual immigrant quota</strong> if places remain, ahead of <strong>expelled foreigners</strong>, but <strong>never ahead of those applying to immigrate for the first time</strong>. A national who re-enters by this route does so as a <strong>second-class citizen</strong>.</p>
-  </div>
-
-  <div class="box blue">
-    <h3>The vote</h3>
-    <p>Only <strong>first-class citizens</strong> vote: those who hold a property in lifelong usufruct. That is why the endowment each person receives on coming of age includes <strong>at least one property</strong>, and everyone enters adult life with the right to vote; only those left with no property lose it. The vote is cast <strong>every month</strong> and falls <strong>on the president alone</strong>, not on the other authorities. If the <strong>ballots cast exceed 20% of the population</strong> and <strong>more than 50%</strong> are unfavorable, the president is <strong>executed</strong>. And only a first-class citizen may stand for the offices, accepting —if they reach the presidency— that same penalty.</p>
-    <p>What moves anyone to vote? <strong>Discontent</strong> and <strong>interest</strong>. The satisfied do not come out; only the <strong>aggrieved</strong> and the <strong>interested</strong> go to the polls. That is why the one thing that truly saves the president is <strong>abstention</strong>, and abstention is earned only through even-handedness, aggrieving no one to favour others. Any <strong>arbitrariness</strong> —favouring one sector at another's expense— manufactures his own votes against: it rouses the aggrieved, adds the interested to them, and pushes turnout toward the lethal threshold. The bond does not punish being unpopular: it punishes being <strong>arbitrary</strong>, for arbitrariness is the one thing that breaks the silence that protects him. That is why the intelligent president understands that he is <strong>bound to be even-handed</strong>: not out of virtue, but out of calculation.</p>
-  </div>
-
-  <div class="box grey">
-    <h3>The endowment</h3>
-    <p>On coming of age, every national is entitled to an <strong>endowment</strong> —which includes at least one property— awarded by <strong>lottery</strong>. The draw is held on 1 January; <strong>three months before</strong>, two numbered lists of equal length are published: those who will come of age and the endowments. In the manner of the ONCE lottery, <strong>a single number</strong> is drawn in public, that of the first chooser: the winner picks an endowment, and with that all the awards are settled, for each next person on the list receives the endowment following the one chosen, and so on. <strong>Properties</strong> —homes, premises and land— always outnumber the people, so the endowment is always guaranteed; <strong>there is no limit on children</strong>.</p>
-  </div>
-
-  <div class="box grey">
-    <h3>Vagrancy</h3>
-    <p>Anyone sleeping in the street is <strong>identified</strong>; if they are not a citizen —neither second- nor first-class— they are <strong>expelled as a criminal</strong>.</p>
-  </div>
-
-  <div class="box grey">
-    <h3>The shelter</h3>
-    <p>The second-class citizen —by themselves or through their social worker— <strong>registers at a state shelter</strong>, where a <strong>dignified room</strong> is assigned to them. They may not change their registration for <strong>30 days</strong>. No one will clean or maintain their room, but they will have the <strong>necessary implements</strong> and <strong>communal washers and dryers</strong>. The canteens are <strong>self-service</strong>, with the duty to clear one's tray. If their room becomes <strong>unsanitary</strong>, they receive a <strong>warning</strong> and counsel from the social service, with notice that a <strong>repeat may be deemed a crime</strong>. The social service's assessment will determine whether a <strong>caregiver</strong> should be assigned, at the state's expense.</p>
-  </div>
-
   <div class="box red">
-    <h3>Coexistence</h3>
-    <p>When a <strong>second-class citizen</strong> accumulates <strong>ten or more complaints</strong> from other second-class citizens —whatever the reason—, they are given the <strong>list of complainants</strong> and have <strong>one month</strong> to settle the disputes and get the complaints withdrawn. If, after that term, they still carry ten or more, they are declared a <strong>criminal</strong> and expelled.</p>
+    <h4>Military disobedience</h4>
+    <p>No law avails against a coup, for the coup is born of breaking the law. The only bolt is to place the defence of the order in the conscience of whoever bears the weapon: <strong>every soldier has the duty to disobey any order that goes against the New Order. More than that, the subordinate is obliged to shoot whoever gives an order contrary to the New Order.</strong> Thus the army cannot become the instrument of whoever would seize the vacant throne, because obedience is owed to the order, not to the one who gives the order. So that this bolt does not hang on the chance of each conscience, it is cultivated: all citizens —and the military above all— learn in their training that <strong>the New Order stands above everything</strong>, and that anyone, but above all whoever bears a weapon, has the <strong>duty to actively combat</strong> whoever attacks it. This exhortation is given <strong>repeatedly to new cadets</strong> as part of their instruction.</p>
   </div>
 
-  <div class="box grey">
-    <h3>Education</h3>
-    <p>Education is <strong>compulsory and free until the age of 16</strong> —including the <strong>canteen</strong> and <strong>school materials</strong>—, and <strong>voluntary thereafter</strong>. The state covers it for every national, whether <strong>second-class or citizen</strong>.</p>
-  </div>
-
-  <div class="box blue">
-    <h3>Accounts and awards</h3>
-    <p>The <strong>state's accounts are public</strong> and exhaustive, open on the internet so that anyone may audit any income or expense. No <strong>advertising item</strong>, direct or indirect, may appear in them. <strong>Works contracts</strong> are auctioned <strong>upward</strong> with a public specification —starting from a minimum, the state raising the sum it will commit—. Compliance with the specification is verified by <strong>two groups of technicians</strong>, one for the awardee and one for the state; in case of disagreement the <strong>courts</strong> decide, and may call in a third group. Whoever breaches the specification is penalised according to the specification itself.</p>
-  </div>
-
-  <h2>V. The two keys</h2>
+  <h2 id="keys">VIII. The two keys</h2>
 
   <p>This whole edifice hangs, in the end, on two pieces. The first is that <strong>spartan floor</strong>. The second is a <strong>lucid people</strong>: educated, self-sufficient, with judgement and without fear. It is not enough to inform them —facts change no one's mind, because the response to information is not rational but <em>visceral</em>—; they must be <em>formed</em>, their character cultivated, a gut at peace that will not let itself be dragged. A people like that rewards accuracy over flattery, checks before believing, and has no need to flee into the drug from a world that no longer feels hostile to it.</p>
 
   <p>Without those two keys, each mechanism inverts into its opposite: the comfortable floor snuffs out effort; the manipulable people turn approval into a fiction, and then the ruler need not govern well, only <strong>lull to sleep</strong> —and the new order degenerates into its opposite, an anaesthetised paradise where the people have everything and rule over nothing—.</p>
 
-  <h2>VI. The honesty of the experiment</h2>
+  <h2 id="experiment">IX. The honesty of the experiment</h2>
 
   <p>And here the confession this essay owes itself: <strong>we cannot know whether it would work. We can only imagine it.</strong> The objections one might raise —that the audience rewards the tribe and not the truth, that power concentrates in whoever says what is real— are observations of <em>our</em> system, not verdicts on this one. Changing the deep parameters, what emerges is unknown: human orders are complex systems that cannot be predicted on paper, only run. And this one has never been run.</p>
 
   <p>What we do know is where its true danger lies, and it is not external. It is the <strong>fear of God</strong> we carry within: the urge to seek a master, to obey with the gut, not to want to see. That urge is not fought with laws; when it loses its god and its king, it seeks a new master —and there, patient, waits the machine that knows everything and could press the emotional spring of each of us, a Mule able to conquer us not with armies but with feelings—. The new order is, at bottom, an entire civilisation trying to run <em>against the grain of the gene that made it obedient</em>. That is why its ultimate wager is that the <strong>supreme throne be occupied by the new order itself</strong>: that there be no master, no god, no man above it —that the place a lord always claimed be held, at last, by the rule itself—.</p>
-
-  <div class="box red">
-    <h3>Military disobedience</h3>
-    <p>No law avails against a coup, for the coup is born of breaking the law. The only bolt is to place the defence of the order in the conscience of whoever bears the weapon: <strong>every soldier has the duty to disobey any order that goes against the New Order. More than that, the subordinate is obliged to shoot whoever gives an order contrary to the New Order.</strong> Thus the army cannot become the instrument of whoever would seize the vacant throne, because obedience is owed to the order, not to the one who gives the order. So that this bolt does not hang on the chance of each conscience, it is cultivated: all citizens —and the military above all— learn in their training that <strong>the New Order stands above everything</strong>, and that anyone, but above all whoever bears a weapon, has the <strong>duty to actively combat</strong> whoever attacks it. This exhortation is given <strong>repeatedly to new cadets</strong> as part of their instruction.</p>
-  </div>
 
   <p>That is why it is offered not as a closed utopia but as an experiment that cracks. The true battlefield is never outside: it is within. And the question this order leaves open —the only one that truly matters— is not whether we will manage to govern ourselves, but <strong>whether we will be capable of not surrendering to a master when the throne falls vacant.</strong></p>
 

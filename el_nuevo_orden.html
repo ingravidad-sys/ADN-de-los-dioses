@@ -60,6 +60,16 @@
   footer .glyphs { color: var(--gold); letter-spacing: 6px; }
   footer a { display: inline-block; margin-top: 24px; font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #6A5A40; text-decoration: none; border: 1px solid #3a3020; padding: 8px 20px; border-radius: 2px; transition: color .2s, border-color .2s; }
   footer a:hover { color: var(--gold); border-color: var(--gold); }
+
+  /* Article navigation and a consistent hierarchy for the reorganised essay. */
+  .toc { margin: 34px 0 42px; padding: 22px 26px; border: 1px solid #55462a; background: #17140f; border-radius: 4px; }
+  .toc h2 { margin: 0 0 14px; font-size: 19px; }
+  .toc ol { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 22px; }
+  .toc a { display: block; font-size: 17px; line-height: 1.4; padding: 5px 0; text-decoration: none; }
+  .toc a:hover, .toc a:focus-visible { text-decoration: underline; }
+  h2[id] { scroll-margin-top: 20px; }
+  .box h4 { font-family: 'Cinzel', serif; font-size: 15px; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 12px; color: inherit; }
+  @media(max-width: 520px) { .toc ol { grid-template-columns: 1fr; } .toc { padding: 18px; } .box { padding: 20px; } }
 </style>
 </head>
 <body>
@@ -81,15 +91,17 @@
 
   <p>Lo que sigue no es una receta ni una profecía. Es un <em>experimento imaginado</em>: una arquitectura coherente, llevada hasta sus últimas consecuencias, para ver si se sostiene. No afirmo que funcionaría. Afirmo que vale la pena imaginarlo con honradez —mostrarlo en pie y mostrarlo crujir—, porque pensar un orden distinto es el único modo de descubrir por qué el nuestro es como es.</p>
 
-  <h2>I. El poder como servicio, no como premio</h2>
+  <nav class="toc" aria-label="Índice del ensayo"><h2>Índice del ensayo</h2><ol><li><a href="#power">I. El poder como servicio, no como premio</a></li><li><a href="#powers">II. Los cinco poderes</a></li><li><a href="#property">III. Propiedad y economía</a></li><li><a href="#citizenship">IV. Nacionalidad y ciudadanía</a></li><li><a href="#welfare">V. Derechos, obligaciones y convivencia</a></li><li><a href="#authorities">VI. Autoridades y servicio público</a></li><li><a href="#justice">VII. Justicia y garantías institucionales</a></li><li><a href="#keys">VIII. Las dos llaves</a></li><li><a href="#experiment">IX. La honestidad del experimento</a></li></ol></nav>
+
+  <h2 id="power">I. El poder como servicio, no como premio</h2>
 
   <p>Hay una ley de hierro bajo toda la historia política: <strong>en todo sistema donde el premio del cargo es el poder, el cargo lo acaban ocupando quienes ansían poder.</strong> Es selección adversa pura. Por más controles que se pongan, el ambicioso siempre tendrá más hambre que el íntegro. La única forma de que gobiernen servidores y no amos es que el cargo <em>deje de ser un premio</em>.</p>
 
-  <p>Imaginemos entonces que el cargo no se elige: <strong>se ofrece</strong>. Cualquiera puede presentarse voluntario. Pero al aceptarlo firma dos condiciones:</p>
+  <p>Imaginemos entonces que el cargo no se elige: <strong>se ofrece</strong>. Todo ciudadano de primera puede presentarse voluntariamente como candidato. La candidatura exige aceptar las condiciones del servicio público y, si llega a la presidencia, la fianza mortal.</p>
 
   <div class="box red">
-    <h3>La fianza mortal</h3>
-    <p>Solo el <strong>presidente</strong> vive bajo ella: es el único cargo que el pueblo evalúa. Cada mes, los ciudadanos de primera puntúan su gestión. Si en esa votación los <strong>votos emitidos superan el 20&nbsp;% de la población</strong> y <strong>más del 50&nbsp;%</strong> de ellos son desfavorables, acepta su propia <strong>ejecución</strong>. Se gobierna con la vida como fianza. Los demás cargos no responden ante el voto, sino ante quien los nombra; pero cualquiera que asciende puede verse obligado a ocupar la presidencia, y con ella, esta fianza.</p>
+    <h4>La fianza mortal</h4>
+    <p>Solo el <strong>presidente</strong> vive bajo ella: es el único cargo que el pueblo evalúa. Cada mes, los ciudadanos de primera puntúan su gestión. Si en esa votación los <strong>votos emitidos superan el 20 % de la población</strong> y <strong>más del 50 %</strong> de ellos son desfavorables, acepta su propia <strong>ejecución</strong>. Se gobierna con la vida como fianza. Los demás cargos no responden ante el voto, sino ante quien los nombra; pero cualquiera que asciende puede verse obligado a ocupar la presidencia, y con ella, esta fianza.</p>
   </div>
 
   <p>Puede sonar brutal, pero no lo es —o no más que su alternativa—. Una mala gestión mata a mucha más gente que la única vida que arriesga el gobernante: una negligencia, una corrupción, una decisión tomada por no perder votos pueden costar cientos o miles de vidas, y hoy quien las provoca paga, a lo sumo, con perder unas elecciones. El nuevo orden solo hace una cosa: que <strong>la escala de la responsabilidad iguale por fin a la del daño</strong>. No es crueldad; es proporción. Y, más allá de eso, mírese lo que hace. Nadie en su sano juicio desea un cargo que puede matarlo; así que el palo mortal <strong>espanta de entrada al interesado</strong>. Solo lo aceptan quienes tienen verdadera vocación de servicio y de sacrificio —como el cura o la monja abrazan el celibato—: el cargo <strong>se autoselecciona para el virtuoso</strong>. Es el reverso exacto de hoy.</p>
@@ -102,30 +114,26 @@
 
   <p>Pero la vocación, por sí sola, no basta. De nada sirve querer servir si no se <strong>sabe</strong> servir. Un gobernante bienintencionado pero incapaz es, a la larga, tan letal para el pueblo —y para sí mismo— como el corrupto: acumula errores, decide tarde y mal, promete lo que no cumple, y mes a mes la puntuación de los administrados lo refleja sin piedad. Porque al pueblo no se le juzga por sus intenciones, sino por lo que recibe. Así, el vínculo mortal no filtra solo por nobleza de propósito, sino también por <strong>competencia</strong>: el incapaz está condenado a disgustar a la mayoría y, en consecuencia, a morir. La vocación te deja entrar; solo la capacidad te mantiene vivo. El sistema no premia al que quiere hacer el bien, sino al que, queriéndolo, sabe hacerlo.</p>
 
-  <div class="box red">
-    <h3>La dimisión</h3>
-    <p>Un cargo es libre de <strong>dimitir en cualquier momento</strong>, siempre que lo haga <strong>antes de la evaluación</strong>, nunca después. Pero como al ingresar <strong>donó todo al estado</strong>, al salir queda reducido a <strong>ciudadano de segunda</strong>.</p>
+  <div class="box blue">
+    <h4>El voto y la abstención</h4>
+    <p>Solo <strong>votan los ciudadanos de primera</strong>, es decir, quienes tienen en usufructo vitalicio un inmueble. La dote permite ejercer ese derecho al alcanzar la mayoría de edad; la pérdida del último inmueble supone perderlo. La evaluación mensual y sus consecuencias son las establecidas en la fianza mortal.</p>
+    <p>¿Qué mueve a alguien a votar? El <strong>descontento</strong> y el <strong>interés</strong>. El satisfecho no acude; a las urnas van solo el <strong>agraviado</strong> y el <strong>interesado</strong>. Por eso lo único que de verdad salva al presidente es la <strong>abstención</strong>, y la abstención solo se gana con ecuanimidad, no agraviando a nadie para favorecer a otros. Cualquier <strong>arbitrariedad</strong> —favorecer a un sector a costa de otro— le fabrica sus propios votos en contra: levanta al agraviado, le suma el interesado y empuja la participación hacia el umbral mortal. La fianza no castiga ser impopular: castiga ser <strong>arbitrario</strong>, porque la arbitrariedad es lo único que rompe el silencio que lo protege. Por eso el presidente inteligente comprende que está <strong>obligado a ser ecuánime</strong>: no por virtud, sino por cálculo.</p>
   </div>
 
-  <div class="box red">
-    <h3>La jubilación</h3>
-    <p>Al cumplir los <strong>65 años</strong>, el cargo puede <strong>reengancharse</strong> con un <strong>incremento del 10 %</strong>, o <strong>jubilarse</strong>: pasa entonces a <strong>ciudadano</strong> y conserva su <strong>dotación mensual de por vida</strong> —mientras cumpla los requisitos de ciudadano—, con el <strong>75 %</strong> para la viuda o el viudo; y, a diferencia del servidor en activo, puede <strong>acumular patrimonio libremente</strong>, pues a esa edad lo que acumule revertirá pronto al común. El reenganche obliga a <strong>al menos un año</strong>: quien dimite después de los 65 sin haber cumplido los 66 pierde ese 10 %. Cumplidos los 66, puede dejar el cargo cuando quiera —conservando ya ese 10 %— o seguir en él.</p>
-  </div>
-
-  <h2>II. Los cinco poderes</h2>
+  <h2 id="powers">II. Los cinco poderes</h2>
 
   <p>Un poder sin contrapesos se pudre aunque esté bien diseñado. El nuevo orden reparte el poder en cinco, y la fianza mortal solo rige donde debe.</p>
 
   <ul class="powers">
     <li><b>Legislativo.</b> El cargo que marca la dirección y representa la voluntad del pueblo. En su cúspide está el <strong>presidente</strong>, el único que vive bajo la fianza mortal y al que el pueblo puntúa cada mes. Aquí el poder emana del pueblo <em>de verdad y sin pausa</em>: no cada cuatro años, sino en un referéndum permanente con la máxima sanción posible.</li>
-    <li><b>Ejecutivo.</b> En una sociedad sin miseria ni jerarquía entronizada, la mayoría de los conflictos se secan solos, de modo que el ejecutivo queda mínimo. Su razón de ser es frenar a las <strong>mafias</strong>, que son la sombra del sistema: el ansia de dominio que, expulsada de las vías legítimas, se refugia en lo ilegal. Viven del apetito, no de la necesidad —drogas, prostitución, apuestas, corrupción—, y por eso no desaparecen. La línea moral es nítida: libertad total sobre uno mismo —hasta para arruinarse o drogarse, si se está informado—; toda la fuerza del estado allí donde hay una víctima que no consiente. La droga, de hecho, se dispensa gratis y pura en farmacias, con información exhaustiva: así se aniquila el mercado del traficante, mientras un mundo que no es hostil le va quitando a la droga su razón de ser, que siempre fue huir.</li>
+    <li><b>Ejecutivo.</b> En una sociedad sin miseria ni jerarquía entronizada, la mayoría de los conflictos se secan solos, de modo que el ejecutivo queda mínimo. Su razón de ser es frenar a las <strong>mafias</strong>, que son la sombra del sistema: el ansia de dominio que, expulsada de las vías legítimas, se refugia en lo ilegal. Viven del apetito, no de la necesidad —drogas, prostitución, apuestas, corrupción—, y por eso no desaparecen. La línea moral es nítida: libertad total sobre uno mismo —hasta para arruinarse o drogarse, si se está informado—; toda la fuerza del estado allí donde hay una víctima que no consiente. La droga, de hecho, se dispensa gratis y pura en farmacias, con información exhaustiva: así se aniquila el mercado del traficante, mientras un mundo que no es hostil le va quitando a la droga su razón de ser, que siempre fue huir. La dispensación no exime a los ciudadanos de los controles de alcohol y drogas previstos más adelante.</li>
     <li><b>Judicial.</b> El único poder que <em>no</em> se somete a la popularidad, y es deliberado: la justicia debe proteger al impopular, y un juez que necesitara el aprobado de la mayoría haría linchamientos. Son jueces de carrera, profesionales e independientes, rendidos a cuentas no por gustar sino por <strong>acertar</strong>: tres sentencias revocadas en contra dentro de un plazo de cinco años —contados desde la fecha de cada sentencia—, y expulsión de la judicatura. Expulsión, no muerte —un juez bajo amenaza de muerte sería cobarde—. Así, a salvo del voto, el judicial es el guardián de las minorías frente a la mayoría.</li>
     <li><b>Económico.</b> El poder que históricamente compra a todos los demás. El nuevo orden lo desactiva por la raíz, y merece capítulo aparte.</li>
-    <li><b>Prensa y medios.</b> El más peligroso de todos para este sistema, porque todo él descansa en que la puntuación del pueblo <em>refleje la verdad</em>, y los medios son justo el poder capaz de separar la opinión de la verdad. De hecho, el poder que en el viejo mundo descansaba en el legislativo se desplaza aquí: si el poder reside <em>de verdad</em> en el pueblo y los medios moldean su opinión, quien domina los medios domina al soberano. Por eso la ley impone la <strong>diversidad</strong> y quiebra todo monopolio: <strong>no existen personas jurídicas, y ninguna persona física puede acumular más del 10 % de los medios</strong>, para que ninguna voz pueda, por sí sola, fabricar la opinión del pueblo. La diversidad y la audiencia filtran la credibilidad —un medio vive de la publicidad, la publicidad de la audiencia, y la audiencia de la credibilidad—, pero ese filtro solo da verdad sobre un público lúcido y con una capa de hechos comprobable por todos. Y aquí asoma el abismo: si esa capa de hechos la arbitra una máquina, quien controle la máquina controla la definición misma de lo real.</li>
+    <li><b>Prensa y medios.</b> El poder capaz de separar la opinión de la verdad. En un sistema donde el voto del pueblo decide la continuidad del presidente, su independencia y pluralidad son esenciales. La diversidad y la audiencia filtran la credibilidad —un medio vive de la publicidad, la publicidad de la audiencia, y la audiencia de la credibilidad—, pero ese filtro solo da verdad sobre un público lúcido y con una capa de hechos comprobable por todos. Y aquí asoma el abismo: si esa capa de hechos la arbitra una máquina, quien controle la máquina controla la definición misma de lo real.</li>
   </ul>
 
   <div class="box red">
-    <h3>El mayor poder del nuevo orden: la prensa y los medios</h3>
+    <h4>El mayor poder del nuevo orden: la prensa y los medios</h4>
     <p>Desaparecido el legislativo electo, <strong>el poder que antes descansaba en él se traslada a la prensa y los medios</strong>: en un sistema donde el poder reside <em>de verdad</em> en el pueblo, quien moldea su opinión manda sobre el soberano. De ahí la pieza más delicada de todo el edificio: <strong>la ley apuesta por la diversidad y la multiplicidad</strong> y prohíbe toda concentración. <strong>No existen personas jurídicas, y ninguna persona física puede controlar más del 10 % de los medios.</strong> Sin un dueño único de la conversación, ninguna voz puede fabricar por sí sola la opinión —y, con ella, la puntuación— del pueblo. Así quedan garantizadas la <strong>libertad de prensa, televisión y medios</strong>: ninguna voz los acapara y el estado no puede publicitarse en ellos.</p>
   </div>
 
@@ -135,12 +143,12 @@
 
   <p>Y aquí está el <strong>equilibrio</strong> —y la inteligencia— de todo el sistema. El gobernante no defenderá la pluralidad de los medios por virtud, sino por <strong>instinto de supervivencia</strong>: como su vida pende de la puntuación mensual del pueblo, le va la piel en que esa puntuación sea <em>verdadera</em> y no un espejismo fabricado. Una prensa cautiva podría hundir a un buen servidor con una calumnia o salvar a un inepto con propaganda; en ambos casos, el veredicto dejaría de medir el servicio. Por eso el propio gobernante —el que más tiene que perder— se convierte en el <strong>primer guardián de la diversidad informativa</strong>: solo con medios plurales y veraces la puntuación del pueblo se ajustará de verdad a su esfuerzo por servir. El sistema no apela a su bondad; <strong>alinea su miedo con la libertad de todos</strong>.</p>
 
-  <h2>III. La propiedad: usufructo vitalicio</h2>
+  <h2 id="property">III. Propiedad y economía</h2>
 
   <p>Aquí está el cimiento material de todo lo demás. Se elimina la <strong>propiedad privada</strong> de raíz: en el nuevo orden <strong>nada se posee en propiedad —ni siquiera el dinero—</strong>. Lo que la sustituye es el <strong>usufructo vitalicio</strong>: la propiedad pertenece a todo el pueblo, y cada cual disfruta en vida del usufructo pleno de cuanto acumule, bienes y dinero por igual. El usufructo del dinero es de <strong>libre circulación</strong> —en vida se gasta, se mueve y se regala sin cargo—; solo revierte al común lo que quede <strong>depositado en el banco a la muerte del titular</strong>. El incentivo a producir y prosperar queda intacto —durante décadas vives de tu esfuerzo—, pero a tu muerte <strong>todo revierte al común</strong>. No hay herencia.</p>
 
   <div class="box red">
-    <h3>Sin herencia, sin testamento</h3>
+    <h4>Sin herencia, sin testamento</h4>
     <p>Dicho sin eufemismos: <strong>el estado es el heredero universal.</strong> Se abole la herencia y el testamento, como institución jurídica, deja de existir —nadie lo redacta, nadie lo lee, ningún notario lo protocoliza—. Lo que una persona tuvo en vida vuelve, íntegro, al pueblo al que perteneció.</p>
   </div>
 
@@ -148,81 +156,138 @@
 
   <p>Las dinastías, sencillamente, no pueden componerse. Nadie sabe el día de su muerte, y el que amasó una fortuna no lo hizo regalándola: su propia naturaleza acaparadora le impide desprenderse a tiempo, de modo que muere con las manos llenas —justo cuando todo revierte—. La muerte es el gran igualador, y la codicia, su cómplice involuntaria. La paradoja es redonda: cuanto más avaro, menos deja a los suyos —quien más se aferró lo entrega todo, al final, a todos.</p>
 
+  <h3>Circulación del patrimonio</h3>
+
   <div class="box blue">
-    <h3>Convertir el usufructo en dinero</h3>
-    <p>En vida, el usufructo <strong>no puede transferirse a otro particular</strong>: la única forma de convertirlo en dinero es <strong>cederlo al estado, que lo subasta</strong>. Y aquí está todo. <strong>A la muerte, el 100 % de cuanto posee una persona revierte al común —sin excepción: cada propiedad y cada activo, y hasta la última moneda de cada cuenta bancaria.</strong> Nada se hereda, nada se reserva. <strong>Y en vida, lo único que no soporta gravamen de ningún tipo es la libre circulación del dinero:</strong> lo que tienes lo gastas, lo regalas y lo mueves sin cargo alguno. La única vez que el estado se queda una parte antes de la muerte es cuando decides <em>convertir</em> un bien en dinero —cediéndolo al estado para que lo subaste—: un <strong>50 %</strong> en inmuebles, vehículos, reservas de valor (oro, joyas, arte y colecciones) derechos exclusivos (de autor, propiedad intelectual y marcas) y <strong>participaciones en corporaciones</strong> (usufructo de una parte de una empresa con activos reales); un <strong>10 %</strong> solo en las <strong>acciones de riesgo</strong>, que son una apuesta. Nada más se grava jamás —y el dinero que esa conversión te deje en las manos revertirá también, al 100 %, a tu muerte, como todo lo demás. La vivienda —bien escaso, fijo, raíz del techo de todos— y los vehículos se reciclan así a través del común y se mantienen accesibles, gravando con fuerza su acaparamiento; la acción de riesgo se grava apenas, para incentivar a quien arriesga capital en lo nuevo. <strong>Las reservas de valor —oro, joyas, arte, colecciones— y los derechos exclusivos —de autor, propiedad intelectual y marcas— reciben un trato idéntico al de los inmuebles</strong>, y por la misma razón. Las primeras son acumulación sin producción, las cámaras acorazadas más silenciosas del privilegio; los segundos son monopolios por naturaleza —un derecho exclusivo sobre una obra, un invento o un nombre— que, dejados perpetuos y heredables, engendran las dinastías más longevas de todas. Gravados al 50 % y revertidos al común a la muerte como todo lo demás, nadie puede sentarse sobre un tesoro de oro ni fundar un imperio de patentes y marcas: lo que uno amasa lo alimenta mientras vive y luego pasa a todos. Cada transacción alimenta el procomún, y liquidar para fundar una saga se vuelve, de paso, un pésimo negocio. Y, de un plumazo, desaparece toda la <strong>burocracia recaudatoria y la de pensiones y prestaciones</strong>: el común no se nutre de impuestos, sino de lo que revierte y se subasta, y el suelo universal hace innecesarios los subsidios y las pensiones.</p>
-  </div>
+    <h4>Convertir el usufructo en dinero</h4>
+    <p>En vida, el usufructo <strong>no puede transferirse a otro particular</strong>: la única forma de convertirlo en dinero es <strong>cederlo al estado, que lo subasta</strong>. Y aquí está todo. <strong>A la muerte, el 100 % de cuanto posee una persona revierte al común —sin excepción: cada propiedad y cada activo, y hasta la última moneda de cada cuenta bancaria.</strong> Nada se hereda, nada se reserva. <strong>Y en vida, lo único que no soporta gravamen de ningún tipo es la libre circulación del dinero:</strong> lo que tienes lo gastas, lo regalas y lo mueves sin cargo alguno. La única vez que el estado se queda una parte antes de la muerte es cuando decides <em>convertir</em> un bien en dinero —cediéndolo al estado para que lo subaste—: un <strong>50 %</strong> en inmuebles, vehículos, reservas de valor (oro, joyas, arte y colecciones), derechos exclusivos (de autor, propiedad intelectual y marcas) y <strong>participaciones en corporaciones</strong> (usufructo de una parte de una empresa con activos reales); un <strong>10 %</strong> solo en las <strong>acciones de riesgo</strong>, que son una apuesta. Nada más se grava jamás —y el dinero que esa conversión te deje en las manos revertirá también, al 100 %, a tu muerte, como todo lo demás.</p>
+  <p>La vivienda —bien escaso, fijo, raíz del techo de todos— y los vehículos se reciclan así a través del común y se mantienen accesibles, gravando con fuerza su acaparamiento; la acción de riesgo se grava apenas, para incentivar a quien arriesga capital en lo nuevo. <strong>Las reservas de valor —oro, joyas, arte, colecciones— y los derechos exclusivos —de autor, propiedad intelectual y marcas— reciben un trato idéntico al de los inmuebles</strong>, y por la misma razón. Las primeras son acumulación sin producción, las cámaras acorazadas más silenciosas del privilegio; los segundos son monopolios por naturaleza —un derecho exclusivo sobre una obra, un invento o un nombre— que, dejados perpetuos y heredables, engendran las dinastías más longevas de todas. Gravados al 50 % y revertidos al común a la muerte como todo lo demás, nadie puede sentarse sobre un tesoro de oro ni fundar un imperio de patentes y marcas: lo que uno amasa lo alimenta mientras vive y luego pasa a todos.</p><p>Cada transacción alimenta el procomún, y liquidar para fundar una saga se vuelve, de paso, un pésimo negocio. Y, de un plumazo, desaparece toda la <strong>burocracia recaudatoria y la de pensiones y prestaciones</strong>: el común no se nutre de impuestos, sino de lo que revierte y se subasta, y el suelo universal hace innecesarios los subsidios y las pensiones.</p></div>
 
   <div class="box red">
-    <h3>El denunciante</h3>
+    <h4>El denunciante</h4>
     <p>La única vía legal para convertir una propiedad en dinero es la subasta del estado; vender fuera del circuito está prohibido. Pero no lo vigila ninguna inspección: lo vigila cada comprador. El delito recae en una sola persona: <strong>el último vendedor, quien vende o intenta vender fuera del circuito y puede demostrarse con pruebas</strong> —nunca el comprador, nunca ninguna mano anterior por la que pasara el bien—. El comprador puede denunciar a ese vendedor cuando quiera, incluso años después, aportando pruebas. Probada la infracción, el bien se confisca —junto con cuantos otros bienes del infractor hagan falta, entregados o incautados— y todo se subasta hasta <strong>diez veces</strong> el valor de subasta del bien estraperlado, o hasta agotar el patrimonio del infractor, lo que ocurra antes: <strong>la mitad para el estado, la mitad para el denunciante</strong>, y el residuo se devuelve al infractor. Si su patrimonio no alcanza las diez veces, queda como <strong>deudor del estado</strong>, con un año de plazo para saldar la diferencia so pena de ser declarado <strong>delincuente</strong> y expulsado. El comprador nunca delinque por comprar; el bien solo se contamina cuando él, a su vez, intenta venderlo fuera del circuito —y entonces es él quien se ha convertido en ese último vendedor—. Ningún mercado negro se sostiene cuando el vendedor jamás puede fiarse del comprador, que tiene medio premio de una pena décupla por delatarlo. ¿Y si el vendedor ha <strong>fallecido</strong>? Entonces ya no hay a quién denunciar, pero el comprador puede desprenderse del bien <strong>sin castigo</strong>: lo <strong>dona al estado</strong>, que lo tasa, lo saca a subasta y le adjudica el <strong>10 % de su valor</strong>.</p>
   </div>
 
   <div class="box blue">
-    <h3>Las subastas</h3>
+    <h4>Las subastas</h4>
     <p>Quien saca un bien a subasta fija su <strong>precio mínimo</strong> —salvo cuando el bien procede de un <strong>embargo por delito</strong>—, y la puja es siempre <strong>al alza</strong>. Los bienes que hereda el estado los tasa el <strong>cuerpo de tasadores del estado</strong> y salen a subasta al alza desde ese valor; si nadie puja por el mínimo, se vuelven a subastar con un <strong>−10 %</strong>, y así sucesivamente hasta colocarlos. El adjudicatario que no remata la compra queda <strong>vetado un año</strong> de todas las subastas; nadie fiscaliza ese veto, pero si dentro de ese año vuelve a no rematar una subasta, la pena es ser declarado <strong>delincuente</strong> y expulsado. Los <strong>artículos de bajo valor</strong>, cuyo umbral se estipula anualmente, pueden agruparse en <strong>lotes</strong> hasta alcanzar ese mínimo.</p>
   </div>
 
   <div class="box blue">
-    <h3>Los tasadores y los peritos</h3>
+    <h4>Los tasadores y los peritos</h4>
     <p>El <strong>cuerpo de tasadores</strong> fija el <strong>valor</strong> de cuanto sale a subasta —lo que revierte al común, lo donado, el mínimo de cada puja—, para que ninguna parta de un número arbitrario; y se ordena en <strong>niveles</strong> por el valor de los bienes, con una sola vara: el <strong>precio de remate</strong>. Cada bien recibe una <strong>tasación múltiple</strong> —varios lo valoran a la vez—, y, rematado, la cercanía de cada tasador al precio final le da <strong>puntos</strong>. Se asciende por puntuación: el de <strong>mayor puntuación</strong> de cada grupo pasa a <strong>adjudicatario</strong> y, cuando llegan los bienes o lotes, decide si son del rango de su grupo, de uno superior o de uno inferior, y los encamina; si <strong>acierta</strong>, entra en el <strong>grupo siguiente</strong>, y si <strong>falla</strong>, vuelve como tasador al suyo. En el grupo más bajo, el de <strong>peor puntuación</strong> es expulsado y entra un voluntario de la <strong>lista de espera</strong>. Para ser tasador basta con ser <strong>ciudadano</strong>: no se exige titulación ni formación, solo <strong>buen ojo clínico</strong>. Así el interés del tasador es acertar, no favorecer: infravalorar para un amigo —o soplárselo a su pareja— lo alejaría del remate y lo haría caer.</p>
     <p>Cada nivel cobra un <strong>sueldo del estado un 10 % mayor</strong> que el de abajo. Y el tasador <strong>solo conserva los bienes que tenía al ingresar</strong>: mientras sirve <strong>no puede incrementar su patrimonio</strong>, así no se aprovecha de lo que tasa. Al salir del cuerpo recupera su <strong>libertad de acumular</strong>.</p>
     <p>El <strong>peritaje</strong>, en cambio, no necesita una burocracia propia que lo vigile. En cada conflicto es el <strong>cargo responsable quien elige la empresa que perita</strong>, y como <strong>le va el cuello</strong> en el acierto del dictamen, elige bien. El peritaje del estado se garantiza por el mismo resorte que todo lo demás: el miedo del que responde.</p>
   </div>
 
+  <p><strong>El alquiler es ilegal</strong>, aunque tolerado. Pero el inquilino ha de saberlo: a la muerte del arrendador, la propiedad alquilada —ilegalmente— pasa al estado <strong>con todo su contenido</strong>, incluidas las pertenencias del propio inquilino. No hay herencia que esperar ni contrato que el estado vaya a respetar.</p>
+
+  <h3>Empresas, moneda y cuentas públicas</h3>
+
   <div class="box blue">
-    <h3>Las corporaciones</h3>
+    <h4>Las corporaciones</h4>
     <p>Tampoco la empresa es una persona: no hay persona jurídica, de modo que la corporación no posee nada ni responde de nada. Lo que existe son personas físicas que detentan sus partes. La <strong>participación</strong> da el usufructo de una parte de una corporación con <strong>activos reales</strong> —inmuebles, vehículos…— y, por eso, recibe el <strong>mismo trato que un inmueble</strong>. Junto a ella está la <strong>acción</strong>: una <strong>apuesta de riesgo</strong>, sin respaldo en activos, que el orden <strong>incentiva</strong> gravándola apenas, para que haya quien arriesgue capital en lo nuevo. Ambas dan derecho a su <strong>fruto</strong>, que no se grava. La <strong>gestión</strong> la ejerce un <strong>gestor elegido en proporción a las participaciones</strong>, nunca un órgano sin rostro.</p>
     <p>La responsabilidad se <strong>limita al valor de lo aportado</strong>, con un <strong>seguro obligatorio</strong> que responde de los daños a terceros: nadie se oculta tras una sociedad, pero nadie arriesga más de lo que puso. Toda <strong>transmisión</strong> se hace por <strong>subasta al alza</strong>: al convertirla en dinero, el estado se queda el <strong>50 %</strong> de una participación —como de un inmueble— y solo el <strong>10 %</strong> de una acción —para premiar el riesgo—. A la <strong>muerte</strong> del titular, todo <strong>revierte al estado</strong> y vuelve a subastarse. No hay <strong>tope general</strong> —uno puede detentar una empresa entera— y ninguna concentración se hereda: muere con su titular.</p>
   </div>
 
   <div class="box red">
-    <h3>Los sectores esenciales</h3>
+    <h4>Los sectores esenciales</h4>
     <p>La única excepción al «sin tope» son los <strong>sectores esenciales</strong> —agua, energía, alimentación y cuantos se declaren— y los <strong>medios de comunicación</strong>: en ellos nadie puede controlar más del <strong>50 %</strong> —el <strong>10 %</strong> en los medios—. Y donde el mercado amenace con cerrarse, el <strong>estado puede entrar a competir</strong> para regularlo. Esa actividad no queda sin dueño: la dirige una <strong>autoridad</strong> que responde de su gestión ante su superior jerárquico y, en última instancia, ante el <strong>presidente</strong>, el único que rinde cuentas con la vida en la evaluación mensual del pueblo. Intervenir en las <strong>prácticas monopolísticas</strong> es, de hecho, una de las funciones de la <strong>máxima autoridad</strong>: si una corporación intenta el monopolio, el <strong>presidente</strong>, en representación del estado, puede emplear los <strong>recursos del estado</strong> para <strong>diversificar y ampliar la oferta</strong> y <strong>bajar los precios abusivos</strong>; y la <strong>evaluación mensual de los ciudadanos</strong> dirá si lo ha hecho bien o mal. Si los bienes y servicios acaban monopolizados y su precio inflado, el presidente lo paga <strong>con su cuello</strong>.</p>
   </div>
 
   <div class="box blue">
-    <h3>La moneda</h3>
+    <h4>La moneda</h4>
     <p>La moneda la <strong>emite el estado</strong>, y solo él. El estado presenta sus <strong>presupuestos</strong> y se atiene a ellos —con una <strong>partida de imprevistos</strong>—, de modo que no gasta más de lo que tiene. El dinero se <strong>emite en función de la demanda de la población</strong>, y cada emisión <strong>queda reflejada en las cuentas públicas</strong>, a la vista de todos: así nadie puede imprimir de más en la sombra, y la inflación deja de ser invisible. Y de la política monetaria responde, en última instancia, el <strong>presidente</strong>: si no es la adecuada, lo paga con su <strong>cuello</strong> en la evaluación mensual del pueblo.</p>
   </div>
 
-  <p><strong>El alquiler es ilegal</strong>, aunque tolerado. Pero el inquilino ha de saberlo: a la muerte del arrendador, la propiedad alquilada —ilegalmente— pasa al estado <strong>con todo su contenido</strong>, incluidas las pertenencias del propio inquilino. No hay herencia que esperar ni contrato que el estado vaya a respetar.</p>
+  <div class="box blue">
+    <h4>Las cuentas y las adjudicaciones</h4>
+    <p>Las <strong>cuentas del estado son públicas</strong> y exhaustivas, abiertas en internet para que cualquiera fiscalice cualquier ingreso o gasto. En ellas <strong>no puede figurar ninguna partida de publicidad</strong>, directa o indirecta. Las <strong>adjudicaciones de obra</strong> se subastan <strong>al alza</strong> con pliego público —se parte de un mínimo y el estado va subiendo el importe que destina—. El cumplimiento del pliego lo verifican <strong>dos grupos de técnicos</strong>, uno del adjudicatario y otro del estado; en caso de desacuerdo deciden los <strong>tribunales</strong>, que pueden recabar un tercer grupo. Quien incumple el pliego es sancionado según el propio pliego.</p>
+  </div>
+
+  <h2 id="citizenship">IV. Nacionalidad y ciudadanía</h2>
+
+  <p>Todo el orden necesita saber qué es cada cual ante él. Las personas se ordenan por su relación con el nuevo orden, en dos grandes grupos —<strong>extranjeros</strong> y <strong>nacionales</strong>— y en una escalera que va del recién llegado al presidente. No es una casta: nadie queda fijado donde nació, y todo nivel se gana o se pierde por lo que uno hace.</p>
+
+  <h3>Los extranjeros</h3>
+
+  <ul class="powers">
+    <li><b>Expulsado.</b> El condenado por delito, fuera nacional o no —si era nacional, <strong>pierde la nacionalidad</strong>—. Puede solicitar un <strong>visado de un año</strong> como ciudadano de segunda, por <strong>sorteo</strong> y <strong>solo con las plazas que queden</strong> tras adjudicar las de los inmigrantes.</li>
+    <li><b>Inmigrante.</b> El extranjero no expulsado que solicita entrar, por <strong>sorteo dentro del cupo anual</strong>, con un <strong>visado de un año</strong> como <strong>ciudadano de segunda</strong> —con <strong>preferencia</strong> sobre los delincuentes que piden reingreso—. Durante ese año está <strong>obligado a adquirir el usufructo de al menos un inmueble</strong>, lo que lo convierte en <strong>ciudadano de primera</strong> y le da derecho a un <strong>visado indefinido</strong>; debe además <strong>mantener esa condición</strong>. Incumplir cualquiera de las dos obligaciones lo convierte en <strong>delincuente</strong> y lo expulsa.</li>
+    <li><b>Turista.</b> El extranjero que no pertenece a ninguna de las dos categorías anteriores y que, a su entrada, <strong>firma la aceptación expresa de las normas del país —incluida la pena de muerte—</strong> y obtiene un <strong>visado indefinido</strong>. Un turista sorprendido durmiendo en la calle paga una <strong>multa de veinte veces el hospedaje medio</strong>; si no la hace efectiva, se le declara <strong>expulsado</strong> y se le expulsa.</li>
+  </ul>
+
+  <div class="box grey">
+    <h4>La segunda oportunidad</h4>
+    <p>Todo el mundo tiene derecho a equivocarse y a una <strong>segunda oportunidad</strong>, pero esa segunda oportunidad <strong>no tiene preferencia sobre quien no ha tenido la primera</strong>. Así, los <strong>expulsados nacionales</strong> pueden entrar en el <strong>cupo anual de inmigrantes</strong> si sobran plazas, por delante de los <strong>expulsados extranjeros</strong>, pero <strong>nunca por delante de quien solicita inmigrar por primera vez</strong>. El nacional que reingresa por esa vía lo hace como <strong>ciudadano de segunda</strong>.</p>
+  </div>
+
+  <h3>La nacionalidad</h3>
+
+  <p>Son nacionales por nacimiento los hijos de madre nacional. Los hijos de inmigrantes con nacionalidad provisional adquieren la nacionalidad definitiva al alcanzar la mayoría de edad. Existe también la nacionalización patrimonial.</p>
+
+  <div class="box red">
+    <h4>Situación de los hijos de los inmigrantes</h4>
+    <p>La nacionalidad del inmigrante es provisional. Sus hijos menores son ciudadanos de segunda y, al alcanzar la mayoría de edad, pasan automáticamente a ciudadanos nacionales, con su dote.</p>
+  </div>
+
+  <div class="box blue">
+    <h4>La nacionalización patrimonial</h4>
+    <p>Hay una vía directa a la nacionalidad, al margen del sorteo y el cupo. El extranjero <strong>no expulsado</strong> que <strong>acepta el nuevo orden</strong> y <strong>cede la totalidad de su patrimonio al estado</strong> —del que <strong>conserva el usufructo vitalicio</strong>— ingresa de inmediato como <strong>ciudadano</strong>, siempre que entre esos bienes figure <strong>al menos un inmueble</strong>. No ocupa plaza del cupo: paga su entrada. Como todo ciudadano, asume desde el primer mes el <strong>control de alcohol y drogas</strong> y sus consecuencias.</p>
+  </div>
+
+  <h3>Categorías de ciudadanía</h3>
+
+  <ul class="powers">
+    <li><b>Ciudadano de segunda.</b> Todo nacional que carece del usufructo de un inmueble, así como los inmigrantes y los expulsados readmitidos mientras dura su visado anual y los hijos menores de inmigrantes con nacionalidad provisional. Dispone del suelo común, de asistencia social y de comedor con alimentación equilibrada, pero <strong>no vota</strong>. Un nacional adulto vuelve a segunda si pierde el usufructo de su último inmueble; puede trabajar, cobrar y adquirir otro en subasta para recuperar la primera categoría. En el caso del inmigrante, se aplica la obligación de conservar la primera categoría.</li>
+    <li><b>Ciudadano de primera.</b> El nacional o inmigrante que dispone del usufructo de al menos un inmueble. Tiene <strong>derecho de voto</strong> y a <strong>presentar su candidatura</strong> al servicio público. El nacional recibe una dote al alcanzar la mayoría de edad, salvo que haya adquirido antes un inmueble: incluso un menor puede obtener la primera categoría y el voto por esa vía, pero queda excluido de la dote de los 18 años.</li>
+    </ul>
+
+  <div class="box grey">
+    <h4>La dote</h4>
+    <p>Al alcanzar la mayoría de edad, todo nacional tiene derecho a una <strong>dote</strong> —que incluye al menos un inmueble— adjudicada por <strong>sorteo</strong>. El 1 de enero se celebra el sorteo; <strong>tres meses antes</strong> se publican dos listas numeradas e iguales en número: la de quienes cumplirán la mayoría de edad y la de las dotes. Al modo de la ONCE, se sortea en público <strong>un solo número</strong>, el del primer elector: el agraciado escoge dote, y con ello quedan hechas todas las adjudicaciones, pues a cada siguiente en la lista le corresponde la dote siguiente a la elegida, y así sucesivamente. Los <strong>inmuebles</strong> —viviendas, locales y terrenos— son siempre más que las personas, así que la dote está siempre garantizada; <strong>no hay límite de hijos</strong>. Quedan excluidos del sorteo quienes ya hayan adquirido la primera categoría antes de la mayoría de edad mediante el usufructo de un inmueble.</p>
+  </div>
+
+  <h2 id="welfare">V. Derechos, obligaciones y convivencia</h2>
 
   <p>Ese suelo común no es solo un lecho y un plato. El nuevo orden garantiza a todos, por igual y sin condiciones, cuatro bienes esenciales —<strong>comida, techo, defensa jurídica y una asistencia social a la que el estado está obligado</strong>— y reserva uno más, la <strong>sanidad completa</strong>, a los <strong>ciudadanos sanos</strong>. <strong>Comida y techo</strong> son <strong>dignos, nunca lujosos</strong>: salvan de morir de hambre y de frío, pero son austeros a propósito, porque la distancia entre ese suelo y la buena vida es el incentivo. La <strong>defensa jurídica</strong>, en cambio, <strong>no se escatima</strong>: es <strong>universal y gratuita</strong>, cada cual elige a su abogado y el estado paga, para que ante la ley el pobre valga lo que el rico —de nada serviría desactivar el poder del dinero si luego comprara mejores abogados—. La <strong>sanidad es privada</strong> —centros y médicos que compiten por la calidad— y de <strong>libre elección</strong>, pero <strong>su coste solo lo asume el estado para los ciudadanos sanos</strong>. La libertad personal queda intacta: cada cual puede fumar o descuidar su peso, pero entonces no es ciudadano sano y <strong>se paga su propia sanidad</strong>, porque no cabe pedir al estado que cubra el gasto de un daño elegido.</p>
 
   <p>Queda una última objeción, la del acomodo: si la red de seguridad fuera cómoda, nadie se movería y la sociedad se pararía. Por eso el suelo es <strong>dignidad, nunca comodidad</strong>: dormitorio y comedor comunes te salvan de morir, pero son espartanos. Esa distancia entre el suelo y la buena vida <em>es</em> el incentivo. Y el emprendedor no desaparece: emprende para su propia vida —que disfruta entera—, por el honor y el nombre que sí perduran tras la muerte, y con una dote de salida que todos reciben, lo que democratiza el emprender en lugar de reservarlo a los herederos.</p>
 
-  <h2>IV. La clasificación de las personas</h2>
+  <div class="box grey">
+    <h4>El albergue</h4>
+    <p>El ciudadano de segunda —por sí mismo o a través de su asistencia social— se <strong>empadrona en un albergue estatal</strong>, donde se le asigna una <strong>habitación digna</strong>. No podrá cambiar de empadronamiento hasta <strong>pasados 30 días</strong>. Nadie limpiará ni mantendrá su habitación, pero dispondrá de los <strong>útiles necesarios</strong> y de <strong>lavadoras y secadoras comunes</strong>. Los comedores son de <strong>autoservicio</strong>, con obligación de recoger la bandeja. Si su habitación resulta <strong>insalubre</strong>, recibe una <strong>amonestación</strong> y el asesoramiento de la asistencia social, con apercibimiento de que la <strong>reincidencia puede considerarse delito</strong>. La valoración de la asistencia social dictaminará si procede asignarle un <strong>cuidador o cuidadora</strong>, con cargo al estado.</p>
+  </div>
 
-  <p>Todo el orden necesita saber qué es cada cual ante él. Las personas se ordenan por su relación con el nuevo orden, en dos grandes grupos —<strong>extranjeros</strong> y <strong>nacionales</strong>— y en una escalera que va del recién llegado al presidente. No es una casta: nadie queda fijado donde nació, y todo nivel se gana o se pierde por lo que uno hace.</p>
-
-  <h3>Los extranjeros</h3>
-  <ul class="powers">
-    <li><b>Expulsado.</b> El condenado por delito, fuera nacional o no —si era nacional, <strong>pierde la nacionalidad</strong>—. Puede solicitar un <strong>visado de un año</strong> como ciudadano de segunda, por <strong>sorteo</strong> y <strong>solo con las plazas que queden</strong> tras adjudicar las de los inmigrantes.</li>
-    <li><b>Inmigrante.</b> El extranjero no expulsado que solicita entrar, por <strong>sorteo dentro del cupo anual</strong>, con un <strong>visado de un año</strong> como <strong>ciudadano de segunda</strong> —con <strong>preferencia</strong> sobre los delincuentes que piden reingreso—. Durante ese año está <strong>obligado a adquirir el usufructo de al menos un inmueble</strong>, lo que lo convierte en <strong>ciudadano de primera</strong> y le da derecho a un <strong>visado indefinido</strong>; debe además <strong>mantener esa condición</strong>. Incumplir cualquiera de las dos obligaciones lo convierte en <strong>delincuente</strong> y lo expulsa.</li>
-    <li><b>Turista.</b> El extranjero no expulsado que, a su entrada, <strong>firma la aceptación expresa de las normas del país —incluida la pena de muerte—</strong> y obtiene un <strong>visado indefinido</strong>. Un turista sorprendido durmiendo en la calle paga una <strong>multa de veinte veces el hospedaje medio</strong>; si no la hace efectiva, se le declara <strong>expulsado</strong> y se le expulsa.</li>
-  </ul>
-
-  <h3>Los nacionales</h3>
-  <ul class="powers">
-    <li><b>Ciudadano de segunda.</b> Todo <strong>hijo de mujer nacional</strong>, los <strong>hijos menores de un inmigrante</strong> con nacionalidad provisional, y también los <strong>inmigrantes</strong> y los <strong>delincuentes readmitidos</strong> mientras dura su visado anual. Tiene el suelo común —techo, comida, defensa jurídica, un <strong>asistente social</strong> al que el estado está obligado y un <strong>comedor social con alimentación equilibrada</strong>—, pero <strong>no vota</strong>. Se <strong>nace de segunda</strong> y se asciende a ciudadano al alcanzar la mayoría de edad; de adulto se <strong>vuelve</strong> a segunda quien da a la subasta su única propiedad (por necesidad, ruina o decisión propia). No es casta ni condena: puede <strong>trabajar, cobrar un sueldo y comprar en subasta una propiedad</strong> para volver a ciudadano. Incluso un <strong>menor</strong> puede alcanzar antes la ciudadanía y el <strong>voto</strong> si adquiere el <strong>usufructo de una propiedad inmobiliaria</strong>; pero ello lo <strong>excluye de la dote</strong> al cumplir los 18.</li>
-    <li><b>Ciudadano.</b> Toda persona que <strong>alcanza la mayoría de edad</strong> siendo su madre <strong>nacional o ciudadana</strong>: adquiere la <strong>nacionalidad</strong> y la <strong>dote</strong> —con su inmueble—, y, por tener patrimonio, es <strong>ciudadano de primera</strong>: gana el <strong>voto</strong> y el derecho a <strong>presentar su candidatura</strong>. Se somete cada mes a un <strong>control de alcohol y drogas</strong>, programado y avisado, que debe superar —puede pedir un <strong>control paralelo</strong> si se debe a medicación—. No comparecer o no superarlo es un <strong>aviso</strong>; la <strong>acumulación de dos avisos</strong> lo convierte automáticamente en <strong>delincuente</strong> y lo expulsa.</li>
-    <li><b>Ciudadano sano.</b> El ciudadano que, <strong>voluntariamente</strong>, se acoge a la sanidad pública y supera los <strong>controles mensuales de tabaquismo y sobrepeso</strong>, programados y avisados. No comparecer o no superar un control es un <strong>aviso</strong>; <strong>dos avisos</strong> lo excluyen del grupo <strong>durante un año</strong>. El sano tiene derecho a que el estado <strong>sufrague íntegramente su asistencia sanitaria</strong>.</li>
-  </ul>
+  <div class="box grey">
+    <h4>La vía pública</h4>
+    <p>Quien duerma en la calle será identificado. Los turistas quedan sujetos a la multa y a las consecuencias de su impago que se establecen en su régimen. Los demás no ciudadanos que duerman en la vía pública serán expulsados como delincuentes. Los ciudadanos de segunda no pueden dormir en la calle: tienen a su disposición el albergue y deben cumplir sus obligaciones de residencia.</p>
+  </div>
 
   <div class="box red">
-    <h3>La inmigración</h3>
-    <p>Al inmigrante no le basta con entrar: su nacionalidad es <strong>provisional</strong>. Dentro del año de visado debe <strong>adquirir el usufructo de al menos un inmueble</strong> para hacerse <strong>ciudadano de primera</strong> y obtener el <strong>visado indefinido</strong>, y luego <strong>mantener esa condición</strong>; incumplir cualquiera de las dos obligaciones lo convierte en <strong>delincuente</strong> y lo expulsa. Sus <strong>hijos</strong>, en cambio, al alcanzar la <strong>mayoría de edad</strong> pasan <strong>automáticamente a ciudadanos nacionales</strong>, con su <strong>dote</strong>.</p>
+    <h4>La convivencia</h4>
+    <p>Cuando un <strong>ciudadano de segunda</strong> acumula <strong>diez o más denuncias</strong> de otros ciudadanos de segunda —sea cual sea el motivo—, se le entrega la <strong>lista de denunciantes</strong> y dispone de <strong>un mes</strong> para resolver las discrepancias y lograr que las retiren. Si, pasado ese plazo, sigue acumulando diez o más, es declarado <strong>delincuente</strong> y expulsado.</p>
   </div>
 
-  <div class="box blue">
-    <h3>La nacionalización patrimonial</h3>
-    <p>Hay una vía directa a la nacionalidad, al margen del sorteo y el cupo. El extranjero <strong>no expulsado</strong> que <strong>acepta el nuevo orden</strong> y <strong>cede la totalidad de su patrimonio al estado</strong> —del que <strong>conserva el usufructo vitalicio</strong>— ingresa de inmediato como <strong>ciudadano</strong>, siempre que entre esos bienes figure <strong>al menos un inmueble</strong>. No ocupa plaza del cupo: paga su entrada. Como todo ciudadano, asume desde el primer mes el <strong>control de alcohol y drogas</strong> y sus consecuencias.</p>
+  <div class="box grey">
+    <h4>La educación</h4>
+    <p>La educación es <strong>obligatoria y gratuita hasta los 16 años</strong> —incluidos el <strong>comedor</strong> y el <strong>material escolar</strong>—, y <strong>voluntaria a partir de esa edad</strong>. El estado la cubre para todo nacional, sea <strong>de segunda o ciudadano</strong>.</p>
   </div>
+
+  <h3>Sanidad y controles de salud</h3>
+
+  <ul class="powers"><li><b>Ciudadano sano.</b> El ciudadano que solicita voluntariamente que el estado sufrague su sanidad y supera los <strong>controles mensuales de tabaquismo y sobrepeso</strong>, programados y avisados. No comparecer o no superarlos supone un aviso; dos avisos lo excluyen del grupo durante un año.</li>
+  <li><b>Ciudadano autolítico.</b> Quien no solicita la condición de sano o queda excluido de ella. Sufraga su propia asistencia sanitaria.</li></ul>
+
+  <div class="box red"><h4>Control de alcohol y drogas</h4><p>Todos los ciudadanos están obligados a comparecer y superar un control mensual, programado y avisado, de alcohol y drogas. Pueden solicitar un control paralelo si el resultado se debe a medicación. No comparecer o no superarlo supone un aviso; dos avisos comportan la declaración de delincuente y la expulsión.</p></div>
+
+  <h2 id="authorities">VI. Autoridades y servicio público</h2>
 
   <p>Sobre los ciudadanos se alza la escalera del <strong>servicio público</strong>. Solo un <strong>ciudadano de primera</strong> —el que tiene patrimonio— puede subir a ella, y lo hace <strong>voluntariamente</strong>, presentándose como <strong>candidato</strong>: pone todo su patrimonio a disposición de la administración, aunque <strong>sigue disfrutándolo y ampliándolo</strong> hasta que es designado para un cargo, y puede <strong>retirar su candidatura</strong> cuando quiera, antes de aceptar un puesto. La candidatura implica aceptar el sistema de ascenso y, llegado el caso de la presidencia, <strong>ofrecer la propia vida en prenda</strong>. Designado para cubrir una vacante, el candidato aún puede aceptar o retirarse; si acepta, <strong>cede todo su patrimonio al estado</strong>.</p>
 
-  <p>El pueblo <strong>no puntúa cada peldaño</strong>: evalúa cada mes <strong>únicamente al presidente</strong>, el único que vive bajo la <strong>fianza mortal</strong>. Los demás cargos responden ante <strong>quien los nombra</strong> —que no los destituye, sino que puede hacerlos descender ascendiendo a otro en su lugar—, y, mientras sirven, <strong>donan su patrimonio al estado</strong> y no pueden adquirir ninguno. Cada vacante —por jubilación, muerte o dimisión— la cubre o la <strong>amortiza</strong> el superior inmediato, por <strong>designación</strong> o por <strong>permuta</strong>, y la elección puede recaer en otra autoridad o en un candidato. El superior elige y permuta <strong>solo a sus subordinados inmediatos</strong>, y puede <strong>amortizar</strong> plazas hasta el mínimo de <strong>cinco</strong> o <strong>crearlas</strong> hasta el máximo de <strong>veinte</strong>. El <strong>ascenso</strong> a un nivel superior es <strong>irrenunciable</strong>, y también lo es la <strong>permuta que conlleva</strong>; solo puede rechazarse la designación para cubrir una vacante de <strong>igual o inferior</strong> nivel. El <strong>vicepresidente</strong> está obligado a ocupar la <strong>presidencia</strong> cuando quede vacante; la vicepresidencia la cubre el presidente por designación. Quien <strong>dimite</strong> —el presidente, solo hasta el día antes de la evaluación— cae a <strong>ciudadano de segunda</strong>, sin recuperar lo donado.</p>
+  <h3>Estructura jerárquica</h3>
+
+  <p>Cada autoridad responde ante su superior inmediato, que elige a sus subordinados y puede relevarlos por permuta. Mientras ejerce el cargo no puede adquirir patrimonio.</p>
 
   <ul class="powers">
     <li><b>Alcalde.</b> De 1 a 100.000 nacionales a cargo.</li>
@@ -234,98 +299,71 @@
 
   <p>Esta escalera se superpone a las <strong>divisiones territoriales</strong> de hoy: cada una toma el nombre que le corresponde por su <strong>población</strong>. Una gran ciudad como Nueva York, por número de habitantes, no sería una alcaldía, sino un <strong>secretariado</strong>. Cada autoridad, del vicepresidente a los gobernadores, manda directamente sobre un <strong>mínimo de cinco y un máximo de veinte</strong> autoridades del nivel inferior; los cargos de <strong>presidente y vicepresidente son únicos</strong>.</p>
 
+  <div class="box blue"><h4>Vacantes y designaciones</h4><p>Ante una vacante por jubilación, muerte o dimisión, el superior inmediato decide si cubrirla o amortizarla, respetando los límites de plazas establecidos. La plaza podrá cubrirse por designación o permuta, eligiendo a otra autoridad o a un candidato.</p><p>El ascenso a un nivel superior es irrenunciable, al igual que la permuta correspondiente. Una autoridad puede rechazar la designación para cubrir una vacante de nivel igual o inferior. El candidato conserva el derecho a retirar su candidatura antes de aceptar un cargo.</p><p>Al quedar vacante la presidencia, el vicepresidente está obligado a ocuparla. La vacante de la vicepresidencia la cubre el presidente por designación.</p></div>
+
   <div class="box red">
-    <h3>El ascenso por permuta</h3>
+    <h4>El ascenso por permuta</h4>
     <p><strong>No hay destitución</strong>: a nadie se le aparta de un cargo para devolverlo a la calle. El único movimiento a la baja es el reverso de un <strong>ascenso</strong>. Cuando una autoridad quiere cambiar a un subordinado, no lo despide: <strong>asciende a otro en su lugar</strong>, y el relevado <strong>permuta</strong>, bajando a ocupar el puesto que deja quien sube. Así el mando también recorre la escalera hacia abajo, pero siempre como contrapartida de alguien que sube. Cada autoridad elige y permuta a sus subordinados inmediatos, y por eso tiene interés en rodearse de los más <strong>competentes</strong>: responde del conjunto que manda.</p>
   </div>
 
   <div class="box red">
-    <h3>El descenso</h3>
-    <p>El que baja no busca una silla vacía: ocupa la que deja <strong>quien sube para reemplazarlo</strong>, y a ese reemplazo <strong>lo elige su superior inmediato</strong>, no la población. Cada autoridad manda <strong>solo sobre sus inferiores inmediatos</strong>: el <strong>gobernador</strong> sustituye a sus <strong>alcaldes</strong>, el <strong>secretario</strong> a sus gobernadores, el <strong>vicepresidente</strong> a sus secretarios y el <strong>presidente</strong>, únicamente, al vicepresidente. Nadie es apartado del servicio por decisión ajena: solo se <strong>permuta</strong> hacia abajo, o se sale por <strong>dimisión</strong> voluntaria —y entonces a ciudadano de segunda— o por <strong>retirada de candidatura</strong>.</p>
+    <h4>El descenso</h4>
+    <p>Ambas autoridades asumen todas las competencias de sus nuevos puestos, incluida la facultad de elegir y sustituir a sus respectivos subordinados inmediatos. Así, una permuta puede desencadenar cambios en cascada hacia los niveles inferiores.</p>
     <p>Así, un cargo alto no puede tocar directamente a uno bajo: influye de forma <strong>indirecta</strong>. Si al <strong>presidente</strong> le disgusta un <strong>alcalde</strong>, puede <strong>manifestarlo públicamente</strong>; y si el gobernador no lo sustituye, el secretario puede sustituir al gobernador, el vicepresidente al secretario y, en último término, el presidente al vicepresidente. La presión recorre la cadena eslabón a eslabón, pero cada cual responde solo ante su inmediato superior.</p>
     <p>Cuando el reemplazo elegido es un <strong>candidato</strong> —y no otra autoridad—, no hay puesto al que permutar: el relevado pasa él mismo a <strong>candidato</strong> y <strong>adquiere el patrimonio</strong> del permutado. Puede entonces <strong>retirar la candidatura y quedarse con ese patrimonio</strong>, saliendo del servicio como <strong>ciudadano de primera</strong> —el patrimonio de un candidato siempre incluye un inmueble—. Esto puede constituir un <strong>incentivo</strong> para el servicio público: aun el que termina apartado sale con un patrimonio —el de quien lo reemplazó—, de modo que servir no condena a la ruina.</p>
     <p>Al descender, la <strong>dotación baja con el cargo</strong> —la que corresponde al nuevo nivel—. Mientras sirva sigue sin poder tener ni adquirir patrimonio, y <strong>puede volver a ascender</strong> por las vías normales: su caída pudo deberse a un error de su superior.</p>
   </div>
 
   <div class="box grey">
-    <h3>La dotación</h3>
+    <h4>La dotación</h4>
     <p>La asignación mensual del cargo es un <strong>tope, no acumulable</strong>, que <strong>no puede destinarse a adquirir propiedades</strong> —ninguna autoridad posee patrimonio inmobiliario mientras sirve—. El estado le abona sus facturas de <strong>transporte y servicios</strong> hasta ese tope; no entran ahí la <strong>defensa jurídica</strong> —gratuita para todos— ni la <strong>sanidad</strong>, gratuita si es ciudadano sano.</p>
-    <p>Todas las dotaciones se calculan a partir de la del <strong>alcalde</strong>: a cada nivel se le asigna un <strong>tope de gasto mensual</strong> un <strong>50&nbsp;% superior</strong> al del inmediatamente inferior. La del alcalde <strong>nunca baja</strong>; y si <strong>faltan candidatos</strong>, se <strong>incrementa un 10&nbsp;%</strong> —y con ella, todas las demás— hasta que el servicio público resulte lo bastante atractivo para cubrirse. Así el sueldo del poder lo fija la <strong>escasez de quien quiera ejercerlo</strong>, no el propio poder.</p>
+    <p>Todas las dotaciones se calculan a partir de la del <strong>alcalde</strong>: a cada nivel se le asigna un <strong>tope de gasto mensual</strong> un <strong>50 % superior</strong> al del inmediatamente inferior. La del alcalde <strong>nunca baja</strong>; y si <strong>faltan candidatos</strong>, se <strong>incrementa un 10 %</strong> —y con ella, todas las demás— hasta que el servicio público resulte lo bastante atractivo para cubrirse. Así el sueldo del poder lo fija la <strong>escasez de quien quiera ejercerlo</strong>, no el propio poder.</p>
   </div>
 
   <div class="box red">
-    <h3>El delito y la pena</h3>
-    <p>Con el estado asumiendo las necesidades básicas, <strong>nadie necesita delinquir</strong>: el que delinque lo hace por vicio, y no puede alegar exclusión donde hay igualdad de oportunidades. Por eso la pena no busca reeducar, sino proteger a la víctima. Quien comete un delito es juzgado; con sentencia firme es absuelto o declarado <strong>delincuente</strong>, y la pena se gradúa según el daño. Si la víctima <strong>murió</strong>, la pena es de <strong>muerte</strong>. Si hubo <strong>lesión permanente o agresión sexual física</strong>, la <strong>víctima elige</strong> entre la <strong>expulsión y la muerte</strong>. Si el daño fue al <strong>patrimonio común</strong> —un pirómano, por ejemplo—, la pena mínima es la <strong>expulsión</strong>, y un <strong>jurado</strong> decide si aplicar la de muerte. Si el delito fue <strong>económico</strong>, la pena es <strong>cien veces el daño</strong>. El expulsado deja de ser nacional, sin preferencia de reingreso. Si el delincuente es <strong>varón</strong>, solo él es expulsado. Si es <strong>mujer nacional</strong>, también solo ella: sus hijos menores pasan a <strong>ciudadanos de segunda</strong> hasta alcanzar la mayoría de edad. Si es <strong>extranjera</strong>, es expulsada <strong>junto con sus hijos que no sean ciudadanos</strong>; y si una <strong>madre inmigrante</strong> es condenada a muerte, sus hijos son expulsados.</p>
+    <h4>La dimisión</h4>
+    <p>Una autoridad puede <strong>dimitir en cualquier momento</strong>; el presidente, únicamente hasta el día anterior a la evaluación mensual. Quien dimite pasa a ciudadano de segunda sin recuperar el patrimonio cedido al estado.</p>
   </div>
 
   <div class="box red">
-    <h3>Los menores</h3>
+    <h4>La jubilación</h4>
+    <p>Al cumplir los <strong>65 años</strong>, el cargo puede <strong>reengancharse</strong> con un <strong>incremento del 10 %</strong>, o <strong>jubilarse</strong>: pasa entonces a <strong>ciudadano</strong> y conserva su <strong>dotación mensual de por vida</strong> —mientras cumpla los requisitos de ciudadano—, con el <strong>75 %</strong> para la viuda o el viudo; y, a diferencia del servidor en activo, puede <strong>acumular patrimonio libremente</strong>, pues a esa edad lo que acumule revertirá pronto al común. El reenganche obliga a <strong>al menos un año</strong>: quien dimite después de los 65 sin haber cumplido los 66 pierde ese 10 %. Cumplidos los 66, puede dejar el cargo cuando quiera —conservando ya ese 10 %— o seguir en él.</p>
+  </div>
+
+  <h2 id="justice">VII. Justicia y garantías institucionales</h2>
+
+  <div class="box red">
+    <h4>El delito y la pena</h4>
+    <p>Con el estado asumiendo las necesidades básicas, <strong>nadie necesita delinquir</strong>: el que delinque lo hace por vicio, y no puede alegar exclusión donde hay igualdad de oportunidades. Por eso la pena no busca reeducar, sino proteger a la víctima. Quien comete un delito es juzgado; con sentencia firme es absuelto o declarado <strong>delincuente</strong>, y la pena se gradúa según el daño. Si la víctima <strong>murió</strong>, la pena es de <strong>muerte</strong>. Si hubo <strong>lesión permanente o agresión sexual física</strong>, la <strong>víctima elige</strong> entre la <strong>expulsión y la muerte</strong>. Si el daño fue al <strong>patrimonio común</strong> —un pirómano, por ejemplo—, la pena mínima es la <strong>expulsión</strong>, y un <strong>jurado</strong> decide si aplicar la de muerte. Si el delito fue <strong>económico</strong>, la pena es <strong>cien veces el daño</strong>. El expulsado deja de ser nacional, sin preferencia de reingreso sobre los inmigrantes de primera solicitud. Si el delincuente es <strong>varón</strong>, solo él es expulsado. Si es <strong>mujer nacional</strong>, también solo ella: sus hijos menores pasan a <strong>ciudadanos de segunda</strong> hasta alcanzar la mayoría de edad. Si es <strong>extranjera</strong>, es expulsada <strong>junto con sus hijos que no sean ciudadanos</strong>; y si una <strong>madre inmigrante</strong> es condenada a muerte, sus hijos son expulsados.</p>
+  </div>
+
+  <div class="box red">
+    <h4>Los menores</h4>
     <p><strong>Delitos contra un menor.</strong> Aquí la víctima no está en condiciones de elegir la pena, así que decide el <strong>juez</strong>: si hay delito grave —violencia, abuso o agresión sexual—, la pena es <strong>capital</strong>, sin elección; los demás siguen la escala ordinaria, agravada.</p>
     <p><strong>Delitos entre menores.</strong> No se les aplica la escala del adulto, porque el menor aún no ha recibido la dote ni ha entrado en el pacto: es el único caso en que cabe <strong>reeducar</strong>. El juez determina si hay delito; si lo hay, el menor pasa a un régimen de <strong>tutela correctiva</strong> hasta la mayoría de edad, ejercida por los <strong>padres y/o la asistencia social</strong>. En los casos graves, los padres <strong>pierden la patria potestad</strong>, que pasa al <strong>estado</strong> y queda tutelada por la asistencia social. Al alcanzar la mayoría, <strong>borrón y cuenta nueva</strong>; pero si reincide ya de adulto, se le aplica la escala completa sin atenuante.</p>
   </div>
 
   <div class="box grey">
-    <h3>La apelación</h3>
+    <h4>La apelación</h4>
     <p>El condenado puede <strong>apelar hasta dos veces</strong>. En cada apelación, si la pena es <strong>económica o patrimonial</strong> se <strong>incrementa un 10 %</strong>; si es de <strong>expulsión o muerte</strong>, no puede incrementarse.</p>
   </div>
 
-  <div class="box grey">
-    <h3>La segunda oportunidad</h3>
-    <p>Todo el mundo tiene derecho a equivocarse y a una <strong>segunda oportunidad</strong>, pero esa segunda oportunidad <strong>no tiene preferencia sobre quien no ha tenido la primera</strong>. Así, los <strong>expulsados nacionales</strong> pueden entrar en el <strong>cupo anual de inmigrantes</strong> si sobran plazas, por delante de los <strong>expulsados extranjeros</strong>, pero <strong>nunca por delante de quien solicita inmigrar por primera vez</strong>. El nacional que reingresa por esa vía lo hace como <strong>ciudadano de segunda</strong>.</p>
-  </div>
-
-  <div class="box blue">
-    <h3>El voto</h3>
-    <p>Solo votan los <strong>ciudadanos de primera</strong>: quienes tienen en usufructo vitalicio una propiedad. Por eso la dote que cada cual recibe en su mayoría de edad incluye <strong>al menos un inmueble</strong>, y todos entran en la vida adulta con derecho a voto; solo lo pierde quien se queda sin ninguna propiedad. El voto se emite <strong>cada mes</strong> y recae <strong>exclusivamente sobre el presidente</strong>, no sobre las demás autoridades. Si los <strong>votos emitidos superan el 20&nbsp;% de la población</strong> y <strong>más del 50&nbsp;%</strong> son desfavorables, el presidente es <strong>ejecutado</strong>. Y solo un ciudadano de primera puede presentarse a los cargos, aceptando —si llega a presidente— esa misma pena.</p>
-    <p>¿Qué mueve a alguien a votar? El <strong>descontento</strong> y el <strong>interés</strong>. El satisfecho no acude; a las urnas van solo el <strong>agraviado</strong> y el <strong>interesado</strong>. Por eso lo único que de verdad salva al presidente es la <strong>abstención</strong>, y la abstención solo se gana con ecuanimidad, no agraviando a nadie para favorecer a otros. Cualquier <strong>arbitrariedad</strong> —favorecer a un sector a costa de otro— le fabrica sus propios votos en contra: levanta al agraviado, le suma el interesado y empuja la participación hacia el umbral mortal. La fianza no castiga ser impopular: castiga ser <strong>arbitrario</strong>, porque la arbitrariedad es lo único que rompe el silencio que lo protege. Por eso el presidente inteligente comprende que está <strong>obligado a ser ecuánime</strong>: no por virtud, sino por cálculo.</p>
-  </div>
-
-  <div class="box grey">
-    <h3>La dote</h3>
-    <p>Al alcanzar la mayoría de edad, todo nacional tiene derecho a una <strong>dote</strong> —que incluye al menos un inmueble— adjudicada por <strong>sorteo</strong>. El 1 de enero se celebra el sorteo; <strong>tres meses antes</strong> se publican dos listas numeradas e iguales en número: la de quienes cumplirán la mayoría de edad y la de las dotes. Al modo de la ONCE, se sortea en público <strong>un solo número</strong>, el del primer elector: el agraciado escoge dote, y con ello quedan hechas todas las adjudicaciones, pues a cada siguiente en la lista le corresponde la dote siguiente a la elegida, y así sucesivamente. Los <strong>inmuebles</strong> —viviendas, locales y terrenos— son siempre más que las personas, así que la dote está siempre garantizada; <strong>no hay límite de hijos</strong>.</p>
-  </div>
-
-  <div class="box grey">
-    <h3>La mendicidad</h3>
-    <p>Quien duerma en la calle es <strong>identificado</strong>; si no es ciudadano —ni de segunda ni de primera—, es <strong>expulsado como delincuente</strong>.</p>
-  </div>
-
-  <div class="box grey">
-    <h3>El albergue</h3>
-    <p>El ciudadano de segunda —por sí mismo o a través de su asistencia social— se <strong>empadrona en un albergue estatal</strong>, donde se le asigna una <strong>habitación digna</strong>. No podrá cambiar de empadronamiento hasta <strong>pasados 30 días</strong>. Nadie limpiará ni mantendrá su habitación, pero dispondrá de los <strong>útiles necesarios</strong> y de <strong>lavadoras y secadoras comunes</strong>. Los comedores son de <strong>autoservicio</strong>, con obligación de recoger la bandeja. Si su habitación resulta <strong>insalubre</strong>, recibe una <strong>amonestación</strong> y el asesoramiento de la asistencia social, con apercibimiento de que la <strong>reincidencia puede considerarse delito</strong>. La valoración de la asistencia social dictaminará si procede asignarle un <strong>cuidador o cuidadora</strong>, con cargo al estado.</p>
-  </div>
-
   <div class="box red">
-    <h3>La convivencia</h3>
-    <p>Cuando un <strong>ciudadano de segunda</strong> acumula <strong>diez o más denuncias</strong> de otros ciudadanos de segunda —sea cual sea el motivo—, se le entrega la <strong>lista de denunciantes</strong> y dispone de <strong>un mes</strong> para resolver las discrepancias y lograr que las retiren. Si, pasado ese plazo, sigue acumulando diez o más, es declarado <strong>delincuente</strong> y expulsado.</p>
+    <h4>La desobediencia militar</h4>
+    <p>Contra el golpe no sirve ninguna ley, porque el golpe nace de romperla. El único cerrojo es poner la defensa del orden en la conciencia de quien empuña el arma: <strong>todo militar tiene el deber de desobedecer cualquier orden que vaya contra el Nuevo Orden. Más aún, el subordinado está obligado a disparar contra quien dé una orden contraria al Nuevo Orden.</strong> Así el ejército no puede volverse instrumento de quien quiera ocupar el trono vacío, porque la obediencia se debe al orden, no a quien da la orden. Para que ese cerrojo no dependa del azar de cada conciencia, se cultiva: todos los ciudadanos —y de manera especial los militares— aprenden en su formación que <strong>el Nuevo Orden está por encima de todo</strong> y que cualquiera, pero sobre todo quien porta un arma, tiene la <strong>obligación de combatir activamente</strong> a quien atente contra él. Esta arenga se imparte <strong>repetidamente a los nuevos cadetes</strong> como parte de su instrucción.</p>
   </div>
 
-  <div class="box grey">
-    <h3>La educación</h3>
-    <p>La educación es <strong>obligatoria y gratuita hasta los 16 años</strong> —incluidos el <strong>comedor</strong> y el <strong>material escolar</strong>—, y <strong>voluntaria a partir de esa edad</strong>. El estado la cubre para todo nacional, sea <strong>de segunda o ciudadano</strong>.</p>
-  </div>
-
-  <div class="box blue">
-    <h3>Las cuentas y las adjudicaciones</h3>
-    <p>Las <strong>cuentas del estado son públicas</strong> y exhaustivas, abiertas en internet para que cualquiera fiscalice cualquier ingreso o gasto. En ellas <strong>no puede figurar ninguna partida de publicidad</strong>, directa o indirecta. Las <strong>adjudicaciones de obra</strong> se subastan <strong>al alza</strong> con pliego público —se parte de un mínimo y el estado va subiendo el importe que destina—. El cumplimiento del pliego lo verifican <strong>dos grupos de técnicos</strong>, uno del adjudicatario y otro del estado; en caso de desacuerdo deciden los <strong>tribunales</strong>, que pueden recabar un tercer grupo. Quien incumple el pliego es sancionado según el propio pliego.</p>
-  </div>
-
-  <h2>V. Las dos llaves</h2>
+  <h2 id="keys">VIII. Las dos llaves</h2>
 
   <p>Todo este edificio pende, al final, de dos piezas. La primera es ese <strong>suelo espartano</strong>. La segunda es un <strong>pueblo lúcido</strong>: educado, autosuficiente, con criterio y sin miedo. No basta con informarlo —los datos no cambian de opinión a nadie, porque la respuesta a la información no es racional sino <em>visceral</em>—; hay que <em>formarlo</em>, cultivar el carácter, una víscera en paz que no se deje arrastrar. Un pueblo así premia la exactitud sobre el halago, comprueba antes de creer, y no necesita huir hacia la droga de un mundo que ya no le resulta hostil.</p>
 
   <p>Sin esas dos llaves, cada mecanismo se invierte en su contrario: el suelo cómodo apaga el esfuerzo; el pueblo manipulable convierte la aprobación en una ficción, y entonces el gobernante no tiene que gobernar bien, sino solo <strong>adormecer</strong> —y el nuevo orden degenera en su opuesto, un paraíso anestesiado donde la gente lo tiene todo y no manda en nada—.</p>
 
-  <h2>VI. La honestidad del experimento</h2>
+  <h2 id="experiment">IX. La honestidad del experimento</h2>
 
   <p>Y aquí la confesión que este ensayo se debe a sí mismo: <strong>no podemos saber si funcionaría. Solo podemos imaginarlo.</strong> Las objeciones que uno pueda ponerle —que la audiencia premia a la tribu y no a la verdad, que el poder se concentra en quien dice qué es real— son observaciones de <em>nuestro</em> sistema, no veredictos sobre este. Al cambiar los parámetros profundos, lo que emerge es desconocido: los órdenes humanos son sistemas complejos que no se predicen desde el papel, solo se corren. Y este nunca se ha corrido.</p>
 
   <p>Lo que sí sabemos es dónde está su verdadero peligro, y no es externo. Es el <strong>temor de Dios</strong> que llevamos dentro: la pulsión a buscar un amo, a obedecer con la víscera, a no querer ver. Esa pulsión no se combate con leyes; cuando pierde a su dios y a su rey, busca un amo nuevo —y ahí espera, paciente, la máquina que todo lo sabe y que podría pulsar el resorte emocional de cada uno, un Mulo capaz de conquistarnos no con ejércitos sino con sentimientos—. El nuevo orden es, en el fondo, una civilización entera intentando funcionar <em>a contrapelo del gen que la hizo obediente</em>. Por eso su apuesta última es que el <strong>trono supremo lo ocupe el propio nuevo orden</strong>: que no haya amo, ni dios, ni hombre por encima de él —que el lugar que siempre reclamó un señor lo ocupe, al fin, la regla misma—.</p>
-
-  <div class="box red">
-    <h3>La desobediencia militar</h3>
-    <p>Contra el golpe no sirve ninguna ley, porque el golpe nace de romperla. El único cerrojo es poner la defensa del orden en la conciencia de quien empuña el arma: <strong>todo militar tiene el deber de desobedecer cualquier orden que vaya contra el Nuevo Orden. Más aún, el subordinado está obligado a disparar contra quien dé una orden contraria al Nuevo Orden.</strong> Así el ejército no puede volverse instrumento de quien quiera ocupar el trono vacío, porque la obediencia se debe al orden, no a quien da la orden. Para que ese cerrojo no dependa del azar de cada conciencia, se cultiva: todos los ciudadanos —y de manera especial los militares— aprenden en su formación que <strong>el Nuevo Orden está por encima de todo</strong> y que cualquiera, pero sobre todo quien porta un arma, tiene la <strong>obligación de combatir activamente</strong> a quien atente contra él. Esta arenga se imparte <strong>repetidamente a los nuevos cadetes</strong> como parte de su instrucción.</p>
-  </div>
 
   <p>Por eso no se ofrece como utopía cerrada, sino como un experimento que cruje. El verdadero campo de batalla nunca está fuera: está dentro. Y la pregunta que este orden deja abierta —la única que de verdad importa— no es si lograremos gobernarnos, sino <strong>si seremos capaces de no entregarnos a un amo cuando el trono quede vacío.</strong></p>
 
